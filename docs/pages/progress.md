@@ -41,7 +41,7 @@ All planned software engineering milestones have been fully implemented in `code
 - **Milestone 4 (Deep Research Chunking & PDF):** Implemented 256-word token sliding chunker with 50-word overlaps, on-device PDF byte-stream text parser preserving 1-based page numbers, and slide-over Passage Inspector drawer.
 - **Milestone 5 (2D Spatial Knowledge Canvas):** Developed 60 FPS HTML5 Canvas with infinite pan, cursor-centric zoom, viewport culling, card dragging, pin locking, and dedicated Web Worker executing UMAP dimensionality reduction ($384\text{d} \to 2\text{D}$) and spring-force collision physics ($r \ge 160\text{px}$).
 - **Milestone 6 (Product Portability & Export):** Engineered versioned JSON workspace bundle export/import (`schemaVersion: 1.0.0`) and standalone zero-dependency offline single-file HTML archive export.
-- **Milestone 7 (Quality Assurance & Academic Deliverables):** 10/10 automated Playwright tests passing offline, 33 verified test cases in `Test_Case.xlsx`, and a complete academic final capstone report in `project-report-final/main.tex`.
+- **Milestone 7 (Quality Assurance & Academic Deliverables):** 10/10 automated Playwright tests passing offline, 29 verified test cases in `Test_Case.xlsx`, and a complete academic final capstone report in `project-report-final/main.tex`.
 
 ---
 
@@ -107,8 +107,6 @@ flowchart LR
 > 
 > - **Excel Spreadsheet (`.xlsx`)**: [`docs/GANTT-Chart/GANTT-Chart.xlsx`](../GANTT-Chart/GANTT-Chart.xlsx) (Fully styled OpenXML with calendar columns)
 > - **Printable / Numbers PDF**: [`docs/GANTT-Chart/GANTT-Chart.pdf`](../GANTT-Chart/GANTT-Chart.pdf) (3-page landscape vector layout)
-> - **Interactive HTML Viewer**: [`docs/GANTT-Chart/GANTT-Chart.html`](../GANTT-Chart/GANTT-Chart.html) (Live filtering by member)
-> - **Universal Data (`.csv`)**: [`docs/GANTT-Chart/GANTT-Chart.csv`](../GANTT-Chart/GANTT-Chart.csv)
 
 ```mermaid
 gantt

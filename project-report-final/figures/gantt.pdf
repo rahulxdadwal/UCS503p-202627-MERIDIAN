@@ -1,0 +1,2699 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 6 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1650.98 1166.667] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1650.98 1166.667] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1650.98 1166.667] /Contents 10 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 28760 >>
+stream
+1 1 1 rg
+0 0 1650.98 1166.667 re f
+0.1 0.15 0.25 rg
+BT /F2 20 Tf 50 1100 Td (Meridian Spatial Cartographer) Tj ET
+0.3 0.35 0.45 rg
+BT /F1 12 Tf 50 1080 Td (UCS503P: Software Engineering (TIET)  |  Project Schedule & Milestone Tracking) Tj ET
+0.2 0.25 0.35 rg
+BT /F1 11 Tf 50 1055 Td (Project Start: Wed, 8/5/2026     Today: Tue, 10/27/2026     Display Week: 1     Page: 1 of 3) Tj ET
+BT /F2 11 Tf 600 1055 Td (Assignee: Rahul Dadwal \(Lead\), Jyotsna Sachdeva, Bisman Singh Rai) Tj ET
+0.15 0.2 0.3 rg
+50 980 1550 30 re f
+1 1 1 rg
+BT /F2 10 Tf 60 990 Td (TASK) Tj ET
+BT /F2 10 Tf 415 990 Td (ASSIGNED TO) Tj ET
+BT /F2 10 Tf 545 990 Td (PROGRESS) Tj ET
+BT /F2 10 Tf 615 990 Td (START) Tj ET
+BT /F2 10 Tf 680 990 Td (END) Tj ET
+BT /F2 8 Tf 744.0 996 Td (Aug 03) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+740.0 980 m 740.0 1010 l S
+BT /F2 8 Tf 810.2 996 Td (Aug 10) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+806.2 980 m 806.2 1010 l S
+BT /F2 8 Tf 876.3 996 Td (Aug 17) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+872.3 980 m 872.3 1010 l S
+BT /F2 8 Tf 942.5 996 Td (Aug 24) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+938.5 980 m 938.5 1010 l S
+BT /F2 8 Tf 1008.6 996 Td (Aug 31) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1004.6 980 m 1004.6 1010 l S
+BT /F2 8 Tf 1074.8 996 Td (Sep 07) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1070.8 980 m 1070.8 1010 l S
+BT /F2 8 Tf 1140.9 996 Td (Sep 14) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1136.9 980 m 1136.9 1010 l S
+BT /F2 8 Tf 1207.1 996 Td (Sep 21) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1203.1 980 m 1203.1 1010 l S
+BT /F2 8 Tf 1273.2 996 Td (Sep 28) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1269.2 980 m 1269.2 1010 l S
+BT /F2 8 Tf 1339.4 996 Td (Oct 05) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1335.4 980 m 1335.4 1010 l S
+BT /F2 8 Tf 1405.5 996 Td (Oct 12) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1401.5 980 m 1401.5 1010 l S
+BT /F2 8 Tf 1471.7 996 Td (Oct 19) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1467.7 980 m 1467.7 1010 l S
+BT /F2 8 Tf 1537.8 996 Td (Oct 26) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1533.8 980 m 1533.8 1010 l S
+0.2 0.25 0.35 rg
+50 965 1550 15 re f
+0.8 0.85 0.9 rg
+BT /F1 7 Tf 742.0 968 Td (M) Tj ET
+BT /F1 7 Tf 751.5 968 Td (T) Tj ET
+BT /F1 7 Tf 760.9 968 Td (W) Tj ET
+BT /F1 7 Tf 770.4 968 Td (T) Tj ET
+BT /F1 7 Tf 779.8 968 Td (F) Tj ET
+BT /F1 7 Tf 789.3 968 Td (S) Tj ET
+BT /F1 7 Tf 798.7 968 Td (S) Tj ET
+BT /F1 7 Tf 808.2 968 Td (M) Tj ET
+BT /F1 7 Tf 817.6 968 Td (T) Tj ET
+BT /F1 7 Tf 827.1 968 Td (W) Tj ET
+BT /F1 7 Tf 836.5 968 Td (T) Tj ET
+BT /F1 7 Tf 846.0 968 Td (F) Tj ET
+BT /F1 7 Tf 855.4 968 Td (S) Tj ET
+BT /F1 7 Tf 864.9 968 Td (S) Tj ET
+BT /F1 7 Tf 874.3 968 Td (M) Tj ET
+BT /F1 7 Tf 883.8 968 Td (T) Tj ET
+BT /F1 7 Tf 893.2 968 Td (W) Tj ET
+BT /F1 7 Tf 902.7 968 Td (T) Tj ET
+BT /F1 7 Tf 912.1 968 Td (F) Tj ET
+BT /F1 7 Tf 921.6 968 Td (S) Tj ET
+BT /F1 7 Tf 931.0 968 Td (S) Tj ET
+BT /F1 7 Tf 940.5 968 Td (M) Tj ET
+BT /F1 7 Tf 949.9 968 Td (T) Tj ET
+BT /F1 7 Tf 959.4 968 Td (W) Tj ET
+BT /F1 7 Tf 968.8 968 Td (T) Tj ET
+BT /F1 7 Tf 978.3 968 Td (F) Tj ET
+BT /F1 7 Tf 987.7 968 Td (S) Tj ET
+BT /F1 7 Tf 997.2 968 Td (S) Tj ET
+BT /F1 7 Tf 1006.6 968 Td (M) Tj ET
+BT /F1 7 Tf 1016.1 968 Td (T) Tj ET
+BT /F1 7 Tf 1025.5 968 Td (W) Tj ET
+BT /F1 7 Tf 1035.0 968 Td (T) Tj ET
+BT /F1 7 Tf 1044.4 968 Td (F) Tj ET
+BT /F1 7 Tf 1053.9 968 Td (S) Tj ET
+BT /F1 7 Tf 1063.3 968 Td (S) Tj ET
+BT /F1 7 Tf 1072.8 968 Td (M) Tj ET
+BT /F1 7 Tf 1082.2 968 Td (T) Tj ET
+BT /F1 7 Tf 1091.7 968 Td (W) Tj ET
+BT /F1 7 Tf 1101.1 968 Td (T) Tj ET
+BT /F1 7 Tf 1110.6 968 Td (F) Tj ET
+BT /F1 7 Tf 1120.0 968 Td (S) Tj ET
+BT /F1 7 Tf 1129.5 968 Td (S) Tj ET
+BT /F1 7 Tf 1138.9 968 Td (M) Tj ET
+BT /F1 7 Tf 1148.4 968 Td (T) Tj ET
+BT /F1 7 Tf 1157.8 968 Td (W) Tj ET
+BT /F1 7 Tf 1167.3 968 Td (T) Tj ET
+BT /F1 7 Tf 1176.7 968 Td (F) Tj ET
+BT /F1 7 Tf 1186.2 968 Td (S) Tj ET
+BT /F1 7 Tf 1195.6 968 Td (S) Tj ET
+BT /F1 7 Tf 1205.1 968 Td (M) Tj ET
+BT /F1 7 Tf 1214.5 968 Td (T) Tj ET
+BT /F1 7 Tf 1224.0 968 Td (W) Tj ET
+BT /F1 7 Tf 1233.4 968 Td (T) Tj ET
+BT /F1 7 Tf 1242.9 968 Td (F) Tj ET
+BT /F1 7 Tf 1252.3 968 Td (S) Tj ET
+BT /F1 7 Tf 1261.8 968 Td (S) Tj ET
+BT /F1 7 Tf 1271.2 968 Td (M) Tj ET
+BT /F1 7 Tf 1280.7 968 Td (T) Tj ET
+BT /F1 7 Tf 1290.1 968 Td (W) Tj ET
+BT /F1 7 Tf 1299.6 968 Td (T) Tj ET
+BT /F1 7 Tf 1309.0 968 Td (F) Tj ET
+BT /F1 7 Tf 1318.5 968 Td (S) Tj ET
+BT /F1 7 Tf 1327.9 968 Td (S) Tj ET
+BT /F1 7 Tf 1337.4 968 Td (M) Tj ET
+BT /F1 7 Tf 1346.8 968 Td (T) Tj ET
+BT /F1 7 Tf 1356.3 968 Td (W) Tj ET
+BT /F1 7 Tf 1365.7 968 Td (T) Tj ET
+BT /F1 7 Tf 1375.2 968 Td (F) Tj ET
+BT /F1 7 Tf 1384.6 968 Td (S) Tj ET
+BT /F1 7 Tf 1394.1 968 Td (S) Tj ET
+BT /F1 7 Tf 1403.5 968 Td (M) Tj ET
+BT /F1 7 Tf 1413.0 968 Td (T) Tj ET
+BT /F1 7 Tf 1422.4 968 Td (W) Tj ET
+BT /F1 7 Tf 1431.9 968 Td (T) Tj ET
+BT /F1 7 Tf 1441.3 968 Td (F) Tj ET
+BT /F1 7 Tf 1450.8 968 Td (S) Tj ET
+BT /F1 7 Tf 1460.2 968 Td (S) Tj ET
+BT /F1 7 Tf 1469.7 968 Td (M) Tj ET
+BT /F1 7 Tf 1479.1 968 Td (T) Tj ET
+BT /F1 7 Tf 1488.6 968 Td (W) Tj ET
+BT /F1 7 Tf 1498.0 968 Td (T) Tj ET
+BT /F1 7 Tf 1507.5 968 Td (F) Tj ET
+BT /F1 7 Tf 1516.9 968 Td (S) Tj ET
+BT /F1 7 Tf 1526.4 968 Td (S) Tj ET
+BT /F1 7 Tf 1535.8 968 Td (M) Tj ET
+BT /F1 7 Tf 1545.3 968 Td (T) Tj ET
+BT /F1 7 Tf 1554.7 968 Td (W) Tj ET
+BT /F1 7 Tf 1564.2 968 Td (T) Tj ET
+BT /F1 7 Tf 1573.6 968 Td (F) Tj ET
+BT /F1 7 Tf 1583.1 968 Td (S) Tj ET
+BT /F1 7 Tf 1592.5 968 Td (S) Tj ET
+0.72 0.8 0.9 rg
+50 943 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 949 Td (Phase 1: Team Formation & Problem Identification \(Week 1\)) Tj ET
+0.98 0.98 0.99 rg
+50 921 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 921 m 1600 921 l S
+740.0 921 m 740.0 943 l S
+806.2 921 m 806.2 943 l S
+872.3 921 m 872.3 943 l S
+938.5 921 m 938.5 943 l S
+1004.6 921 m 1004.6 943 l S
+1070.8 921 m 1070.8 943 l S
+1136.9 921 m 1136.9 943 l S
+1203.1 921 m 1203.1 943 l S
+1269.2 921 m 1269.2 943 l S
+1335.4 921 m 1335.4 943 l S
+1401.5 921 m 1401.5 943 l S
+1467.7 921 m 1467.7 943 l S
+1533.8 921 m 1533.8 943 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 927 Td (Team Formation & Project Brainstorming) Tj ET
+0.1 0.45 0.2 rg
+BT /F2 8.5 Tf 415 927 Td (Team \(All Members\)) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 927 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 927 Td (8/5/26) Tj ET
+BT /F1 8 Tf 680 927 Td (8/7/26) Tj ET
+0.72 0.8 0.9 rg
+758.90 924.00 28.35 16.00 re f
+0.58 0.64 0.72 RG 0.8 w
+758.90 924.00 28.35 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 761.90 928.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 899 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 899 m 1600 899 l S
+740.0 899 m 740.0 921 l S
+806.2 899 m 806.2 921 l S
+872.3 899 m 872.3 921 l S
+938.5 899 m 938.5 921 l S
+1004.6 899 m 1004.6 921 l S
+1070.8 899 m 1070.8 921 l S
+1136.9 899 m 1136.9 921 l S
+1203.1 899 m 1203.1 921 l S
+1269.2 899 m 1269.2 921 l S
+1335.4 899 m 1335.4 921 l S
+1401.5 899 m 1401.5 921 l S
+1467.7 899 m 1467.7 921 l S
+1533.8 899 m 1533.8 921 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 905 Td (Real-World Problem Analysis & Exploration) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 905 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 905 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 905 Td (8/6/26) Tj ET
+BT /F1 8 Tf 680 905 Td (8/9/26) Tj ET
+0.72 0.8 0.9 rg
+768.35 902.00 37.80 16.00 re f
+0.58 0.64 0.72 RG 0.8 w
+768.35 902.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 771.35 906.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 877 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 877 m 1600 877 l S
+740.0 877 m 740.0 899 l S
+806.2 877 m 806.2 899 l S
+872.3 877 m 872.3 899 l S
+938.5 877 m 938.5 899 l S
+1004.6 877 m 1004.6 899 l S
+1070.8 877 m 1070.8 899 l S
+1136.9 877 m 1136.9 899 l S
+1203.1 877 m 1203.1 899 l S
+1269.2 877 m 1269.2 899 l S
+1335.4 877 m 1335.4 899 l S
+1401.5 877 m 1401.5 899 l S
+1467.7 877 m 1467.7 899 l S
+1533.8 877 m 1533.8 899 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 883 Td (Meridian Latent Cartographer Concept Study) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 883 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 883 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 883 Td (8/7/26) Tj ET
+BT /F1 8 Tf 680 883 Td (8/10/26) Tj ET
+0.72 0.8 0.9 rg
+777.80 880.00 37.80 16.00 re f
+0.58 0.64 0.72 RG 0.8 w
+777.80 880.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 780.80 884.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 855 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 855 m 1600 855 l S
+740.0 855 m 740.0 877 l S
+806.2 855 m 806.2 877 l S
+872.3 855 m 872.3 877 l S
+938.5 855 m 938.5 877 l S
+1004.6 855 m 1004.6 877 l S
+1070.8 855 m 1070.8 877 l S
+1136.9 855 m 1136.9 877 l S
+1203.1 855 m 1203.1 877 l S
+1269.2 855 m 1269.2 877 l S
+1335.4 855 m 1335.4 877 l S
+1401.5 855 m 1401.5 877 l S
+1467.7 855 m 1467.7 877 l S
+1533.8 855 m 1533.8 877 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 861 Td (Project Motivation & Problem Domain Exploration) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 861 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 861 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 861 Td (8/8/26) Tj ET
+BT /F1 8 Tf 680 861 Td (8/11/26) Tj ET
+0.72 0.8 0.9 rg
+787.25 858.00 37.80 16.00 re f
+0.58 0.64 0.72 RG 0.8 w
+787.25 858.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 790.25 862.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 833 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 833 m 1600 833 l S
+740.0 833 m 740.0 855 l S
+806.2 833 m 806.2 855 l S
+872.3 833 m 872.3 855 l S
+938.5 833 m 938.5 855 l S
+1004.6 833 m 1004.6 855 l S
+1070.8 833 m 1070.8 855 l S
+1136.9 833 m 1136.9 855 l S
+1203.1 833 m 1203.1 855 l S
+1269.2 833 m 1269.2 855 l S
+1335.4 833 m 1335.4 855 l S
+1401.5 833 m 1401.5 855 l S
+1467.7 833 m 1467.7 855 l S
+1533.8 833 m 1533.8 855 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 839 Td (Problem Statement & Direction Finalization) Tj ET
+0.1 0.45 0.2 rg
+BT /F2 8.5 Tf 415 839 Td (Team \(All Members\)) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 839 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 839 Td (8/10/26) Tj ET
+BT /F1 8 Tf 680 839 Td (8/11/26) Tj ET
+0.72 0.8 0.9 rg
+806.15 836.00 18.90 16.00 re f
+0.58 0.64 0.72 RG 0.8 w
+806.15 836.00 18.90 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 809.15 840.00 Td (100%) Tj ET
+0.95 0.77 0.77 rg
+50 811 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 817 Td (Phase 2: Project Proposal & Requirements Analysis \(Week 2\)) Tj ET
+0.98 0.98 0.99 rg
+50 789 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 789 m 1600 789 l S
+740.0 789 m 740.0 811 l S
+806.2 789 m 806.2 811 l S
+872.3 789 m 872.3 811 l S
+938.5 789 m 938.5 811 l S
+1004.6 789 m 1004.6 811 l S
+1070.8 789 m 1070.8 811 l S
+1136.9 789 m 1136.9 811 l S
+1203.1 789 m 1203.1 811 l S
+1269.2 789 m 1269.2 811 l S
+1335.4 789 m 1335.4 811 l S
+1401.5 789 m 1401.5 811 l S
+1467.7 789 m 1467.7 811 l S
+1533.8 789 m 1533.8 811 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 795 Td (Proposal Development & Solution Documentation) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 795 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 795 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 795 Td (8/12/26) Tj ET
+BT /F1 8 Tf 680 795 Td (8/15/26) Tj ET
+0.95 0.77 0.77 rg
+825.05 792.00 37.80 16.00 re f
+0.76 0.62 0.62 RG 0.8 w
+825.05 792.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 828.05 796.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 767 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 767 m 1600 767 l S
+740.0 767 m 740.0 789 l S
+806.2 767 m 806.2 789 l S
+872.3 767 m 872.3 789 l S
+938.5 767 m 938.5 789 l S
+1004.6 767 m 1004.6 789 l S
+1070.8 767 m 1070.8 789 l S
+1136.9 767 m 1136.9 789 l S
+1203.1 767 m 1203.1 789 l S
+1269.2 767 m 1269.2 789 l S
+1335.4 767 m 1335.4 789 l S
+1401.5 767 m 1401.5 789 l S
+1467.7 767 m 1467.7 789 l S
+1533.8 767 m 1533.8 789 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 773 Td (Functional Analysis & User Interaction Study) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 773 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 773 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 773 Td (8/13/26) Tj ET
+BT /F1 8 Tf 680 773 Td (8/16/26) Tj ET
+0.95 0.77 0.77 rg
+834.51 770.00 37.80 16.00 re f
+0.76 0.62 0.62 RG 0.8 w
+834.51 770.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 837.51 774.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 745 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 745 m 1600 745 l S
+740.0 745 m 740.0 767 l S
+806.2 745 m 806.2 767 l S
+872.3 745 m 872.3 767 l S
+938.5 745 m 938.5 767 l S
+1004.6 745 m 1004.6 767 l S
+1070.8 745 m 1070.8 767 l S
+1136.9 745 m 1136.9 767 l S
+1203.1 745 m 1203.1 767 l S
+1269.2 745 m 1269.2 767 l S
+1335.4 745 m 1335.4 767 l S
+1401.5 745 m 1401.5 767 l S
+1467.7 745 m 1467.7 767 l S
+1533.8 745 m 1533.8 767 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 751 Td (Data Flow Analysis & Workflow Mapping) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 751 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 751 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 751 Td (8/14/26) Tj ET
+BT /F1 8 Tf 680 751 Td (8/17/26) Tj ET
+0.95 0.77 0.77 rg
+843.96 748.00 37.80 16.00 re f
+0.76 0.62 0.62 RG 0.8 w
+843.96 748.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 846.96 752.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 723 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 723 m 1600 723 l S
+740.0 723 m 740.0 745 l S
+806.2 723 m 806.2 745 l S
+872.3 723 m 872.3 745 l S
+938.5 723 m 938.5 745 l S
+1004.6 723 m 1004.6 745 l S
+1070.8 723 m 1070.8 745 l S
+1136.9 723 m 1136.9 745 l S
+1203.1 723 m 1203.1 745 l S
+1269.2 723 m 1269.2 745 l S
+1335.4 723 m 1335.4 745 l S
+1401.5 723 m 1401.5 745 l S
+1467.7 723 m 1467.7 745 l S
+1533.8 723 m 1533.8 745 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 729 Td (Presentation Information Gathering & Structure) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 729 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 729 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 729 Td (8/12/26) Tj ET
+BT /F1 8 Tf 680 729 Td (8/16/26) Tj ET
+0.95 0.77 0.77 rg
+825.05 726.00 47.25 16.00 re f
+0.76 0.62 0.62 RG 0.8 w
+825.05 726.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 828.05 730.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 701 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 701 m 1600 701 l S
+740.0 701 m 740.0 723 l S
+806.2 701 m 806.2 723 l S
+872.3 701 m 872.3 723 l S
+938.5 701 m 938.5 723 l S
+1004.6 701 m 1004.6 723 l S
+1070.8 701 m 1070.8 723 l S
+1136.9 701 m 1136.9 723 l S
+1203.1 701 m 1203.1 723 l S
+1269.2 701 m 1269.2 723 l S
+1335.4 701 m 1335.4 723 l S
+1401.5 701 m 1401.5 723 l S
+1467.7 701 m 1467.7 723 l S
+1533.8 701 m 1533.8 723 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 707 Td (Presentation Content Drafting \(Problem & Goals\)) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 707 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 707 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 707 Td (8/15/26) Tj ET
+BT /F1 8 Tf 680 707 Td (8/18/26) Tj ET
+0.95 0.77 0.77 rg
+853.41 704.00 37.80 16.00 re f
+0.76 0.62 0.62 RG 0.8 w
+853.41 704.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 856.41 708.00 Td (100%) Tj ET
+0.78 0.87 0.76 rg
+50 679 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 685 Td (Phase 3: Architectural Modeling & Initial Diagrams \(Week 3\)) Tj ET
+0.98 0.98 0.99 rg
+50 657 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 657 m 1600 657 l S
+740.0 657 m 740.0 679 l S
+806.2 657 m 806.2 679 l S
+872.3 657 m 872.3 679 l S
+938.5 657 m 938.5 679 l S
+1004.6 657 m 1004.6 679 l S
+1070.8 657 m 1070.8 679 l S
+1136.9 657 m 1136.9 679 l S
+1203.1 657 m 1203.1 679 l S
+1269.2 657 m 1269.2 679 l S
+1335.4 657 m 1335.4 679 l S
+1401.5 657 m 1401.5 679 l S
+1467.7 657 m 1467.7 679 l S
+1533.8 657 m 1533.8 679 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 663 Td (Initial Use Case Diagram & Actor Analysis) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 663 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 663 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 663 Td (8/19/26) Tj ET
+BT /F1 8 Tf 680 663 Td (8/22/26) Tj ET
+0.78 0.87 0.76 rg
+891.21 660.00 37.80 16.00 re f
+0.62 0.70 0.61 RG 0.8 w
+891.21 660.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 894.21 664.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 635 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 635 m 1600 635 l S
+740.0 635 m 740.0 657 l S
+806.2 635 m 806.2 657 l S
+872.3 635 m 872.3 657 l S
+938.5 635 m 938.5 657 l S
+1004.6 635 m 1004.6 657 l S
+1070.8 635 m 1070.8 657 l S
+1136.9 635 m 1136.9 657 l S
+1203.1 635 m 1203.1 657 l S
+1269.2 635 m 1269.2 657 l S
+1335.4 635 m 1335.4 657 l S
+1401.5 635 m 1401.5 657 l S
+1467.7 635 m 1467.7 657 l S
+1533.8 635 m 1533.8 657 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 641 Td (Level 0 Context DFD Preparation) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 641 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 641 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 641 Td (8/19/26) Tj ET
+BT /F1 8 Tf 680 641 Td (8/22/26) Tj ET
+0.78 0.87 0.76 rg
+891.21 638.00 37.80 16.00 re f
+0.62 0.70 0.61 RG 0.8 w
+891.21 638.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 894.21 642.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 613 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 613 m 1600 613 l S
+740.0 613 m 740.0 635 l S
+806.2 613 m 806.2 635 l S
+872.3 613 m 872.3 635 l S
+938.5 613 m 938.5 635 l S
+1004.6 613 m 1004.6 635 l S
+1070.8 613 m 1070.8 635 l S
+1136.9 613 m 1136.9 635 l S
+1203.1 613 m 1203.1 635 l S
+1269.2 613 m 1269.2 635 l S
+1335.4 613 m 1335.4 635 l S
+1401.5 613 m 1401.5 635 l S
+1467.7 613 m 1467.7 635 l S
+1533.8 613 m 1533.8 635 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 619 Td (Level 1 DFD Process & Data Flow Modeling) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 619 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 619 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 619 Td (8/21/26) Tj ET
+BT /F1 8 Tf 680 619 Td (8/25/26) Tj ET
+0.78 0.87 0.76 rg
+910.11 616.00 47.25 16.00 re f
+0.62 0.70 0.61 RG 0.8 w
+910.11 616.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 913.11 620.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 591 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 591 m 1600 591 l S
+740.0 591 m 740.0 613 l S
+806.2 591 m 806.2 613 l S
+872.3 591 m 872.3 613 l S
+938.5 591 m 938.5 613 l S
+1004.6 591 m 1004.6 613 l S
+1070.8 591 m 1070.8 613 l S
+1136.9 591 m 1136.9 613 l S
+1203.1 591 m 1203.1 613 l S
+1269.2 591 m 1269.2 613 l S
+1335.4 591 m 1335.4 613 l S
+1401.5 591 m 1401.5 613 l S
+1467.7 591 m 1467.7 613 l S
+1533.8 591 m 1533.8 613 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 597 Td (Level 2 DFD Internal Workflow Modeling) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 597 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 597 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 597 Td (8/22/26) Tj ET
+BT /F1 8 Tf 680 597 Td (8/25/26) Tj ET
+0.78 0.87 0.76 rg
+919.56 594.00 37.80 16.00 re f
+0.62 0.70 0.61 RG 0.8 w
+919.56 594.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 922.56 598.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 569 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 569 m 1600 569 l S
+740.0 569 m 740.0 591 l S
+806.2 569 m 806.2 591 l S
+872.3 569 m 872.3 591 l S
+938.5 569 m 938.5 591 l S
+1004.6 569 m 1004.6 591 l S
+1070.8 569 m 1070.8 591 l S
+1136.9 569 m 1136.9 591 l S
+1203.1 569 m 1203.1 591 l S
+1269.2 569 m 1269.2 591 l S
+1335.4 569 m 1335.4 591 l S
+1401.5 569 m 1401.5 591 l S
+1467.7 569 m 1467.7 591 l S
+1533.8 569 m 1533.8 591 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 575 Td (Project Presentation Slide Deck Complete Draft) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 575 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 575 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 575 Td (8/19/26) Tj ET
+BT /F1 8 Tf 680 575 Td (8/25/26) Tj ET
+0.78 0.87 0.76 rg
+891.21 572.00 66.15 16.00 re f
+0.62 0.70 0.61 RG 0.8 w
+891.21 572.00 66.15 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 894.21 576.00 Td (100%) Tj ET
+0.85 0.79 0.9 rg
+50 547 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 553 Td (Phase 4: Detailed Design & Refinement \(Week 4\)) Tj ET
+0.98 0.98 0.99 rg
+50 525 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 525 m 1600 525 l S
+740.0 525 m 740.0 547 l S
+806.2 525 m 806.2 547 l S
+872.3 525 m 872.3 547 l S
+938.5 525 m 938.5 547 l S
+1004.6 525 m 1004.6 547 l S
+1070.8 525 m 1070.8 547 l S
+1136.9 525 m 1136.9 547 l S
+1203.1 525 m 1203.1 547 l S
+1269.2 525 m 1269.2 547 l S
+1335.4 525 m 1335.4 547 l S
+1401.5 525 m 1401.5 547 l S
+1467.7 525 m 1467.7 547 l S
+1533.8 525 m 1533.8 547 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 531 Td (Detailed Use Case Diagram & Interaction Extension) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 531 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 531 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 531 Td (8/26/26) Tj ET
+BT /F1 8 Tf 680 531 Td (8/29/26) Tj ET
+0.85 0.79 0.9 rg
+957.36 528.00 37.80 16.00 re f
+0.68 0.63 0.72 RG 0.8 w
+957.36 528.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 960.36 532.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 503 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 503 m 1600 503 l S
+740.0 503 m 740.0 525 l S
+806.2 503 m 806.2 525 l S
+872.3 503 m 872.3 525 l S
+938.5 503 m 938.5 525 l S
+1004.6 503 m 1004.6 525 l S
+1070.8 503 m 1070.8 525 l S
+1136.9 503 m 1136.9 525 l S
+1203.1 503 m 1203.1 525 l S
+1269.2 503 m 1269.2 525 l S
+1335.4 503 m 1335.4 525 l S
+1401.5 503 m 1401.5 525 l S
+1467.7 503 m 1467.7 525 l S
+1533.8 503 m 1533.8 525 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 509 Td (Detailed Level 0 & Level 1 DFD Refinement) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 509 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 509 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 509 Td (8/26/26) Tj ET
+BT /F1 8 Tf 680 509 Td (8/30/26) Tj ET
+0.85 0.79 0.9 rg
+957.36 506.00 47.25 16.00 re f
+0.68 0.63 0.72 RG 0.8 w
+957.36 506.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 960.36 510.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 481 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 481 m 1600 481 l S
+740.0 481 m 740.0 503 l S
+806.2 481 m 806.2 503 l S
+872.3 481 m 872.3 503 l S
+938.5 481 m 938.5 503 l S
+1004.6 481 m 1004.6 503 l S
+1070.8 481 m 1070.8 503 l S
+1136.9 481 m 1136.9 503 l S
+1203.1 481 m 1203.1 503 l S
+1269.2 481 m 1269.2 503 l S
+1335.4 481 m 1335.4 503 l S
+1401.5 481 m 1401.5 503 l S
+1467.7 481 m 1467.7 503 l S
+1533.8 481 m 1533.8 503 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 487 Td (Detailed Level 2 DFD Expansion & Cross-Sync) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 487 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 487 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 487 Td (8/28/26) Tj ET
+BT /F1 8 Tf 680 487 Td (9/1/26) Tj ET
+0.85 0.79 0.9 rg
+976.26 484.00 47.25 16.00 re f
+0.68 0.63 0.72 RG 0.8 w
+976.26 484.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 979.26 488.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 459 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 459 m 1600 459 l S
+740.0 459 m 740.0 481 l S
+806.2 459 m 806.2 481 l S
+872.3 459 m 872.3 481 l S
+938.5 459 m 938.5 481 l S
+1004.6 459 m 1004.6 481 l S
+1070.8 459 m 1070.8 481 l S
+1136.9 459 m 1136.9 481 l S
+1203.1 459 m 1203.1 481 l S
+1269.2 459 m 1269.2 481 l S
+1335.4 459 m 1335.4 481 l S
+1401.5 459 m 1401.5 481 l S
+1467.7 459 m 1467.7 481 l S
+1533.8 459 m 1533.8 481 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 465 Td (Presentation Updates for New Project Scope) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 465 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 465 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 465 Td (8/26/26) Tj ET
+BT /F1 8 Tf 680 465 Td (8/30/26) Tj ET
+0.85 0.79 0.9 rg
+957.36 462.00 47.25 16.00 re f
+0.68 0.63 0.72 RG 0.8 w
+957.36 462.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 960.36 466.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 437 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 437 m 1600 437 l S
+740.0 437 m 740.0 459 l S
+806.2 437 m 806.2 459 l S
+872.3 437 m 872.3 459 l S
+938.5 437 m 938.5 459 l S
+1004.6 437 m 1004.6 459 l S
+1070.8 437 m 1070.8 459 l S
+1136.9 437 m 1136.9 459 l S
+1203.1 437 m 1203.1 459 l S
+1269.2 437 m 1269.2 459 l S
+1335.4 437 m 1335.4 459 l S
+1401.5 437 m 1401.5 459 l S
+1467.7 437 m 1467.7 459 l S
+1533.8 437 m 1533.8 459 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 443 Td (Final Presentation Polish & Submission Readiness) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 443 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 443 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 443 Td (8/30/26) Tj ET
+BT /F1 8 Tf 680 443 Td (9/1/26) Tj ET
+0.85 0.79 0.9 rg
+995.16 440.00 28.35 16.00 re f
+0.68 0.63 0.72 RG 0.8 w
+995.16 440.00 28.35 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 998.16 444.00 Td (100%) Tj ET
+0.78 0.85 0.95 rg
+50 415 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 421 Td (Phase 5: Foundation Prototype - Milestone 1 \(Level 0 Implementation\) \(Week 5\)) Tj ET
+0.98 0.98 0.99 rg
+50 393 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 393 m 1600 393 l S
+740.0 393 m 740.0 415 l S
+806.2 393 m 806.2 415 l S
+872.3 393 m 872.3 415 l S
+938.5 393 m 938.5 415 l S
+1004.6 393 m 1004.6 415 l S
+1070.8 393 m 1070.8 415 l S
+1136.9 393 m 1136.9 415 l S
+1203.1 393 m 1203.1 415 l S
+1269.2 393 m 1269.2 415 l S
+1335.4 393 m 1335.4 415 l S
+1401.5 393 m 1401.5 415 l S
+1467.7 393 m 1467.7 415 l S
+1533.8 393 m 1533.8 415 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 399 Td (Manifest V3 Extension Setup & Local Runtime Architecture) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 399 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 399 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 399 Td (9/2/26) Tj ET
+BT /F1 8 Tf 680 399 Td (9/5/26) Tj ET
+0.78 0.85 0.95 rg
+1023.52 396.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1023.52 396.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1026.52 400.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 371 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 371 m 1600 371 l S
+740.0 371 m 740.0 393 l S
+806.2 371 m 806.2 393 l S
+872.3 371 m 872.3 393 l S
+938.5 371 m 938.5 393 l S
+1004.6 371 m 1004.6 393 l S
+1070.8 371 m 1070.8 393 l S
+1136.9 371 m 1136.9 393 l S
+1203.1 371 m 1203.1 393 l S
+1269.2 371 m 1269.2 393 l S
+1335.4 371 m 1335.4 393 l S
+1401.5 371 m 1401.5 393 l S
+1467.7 371 m 1467.7 393 l S
+1533.8 371 m 1533.8 393 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 377 Td (Transformers.js & MiniLM WASM Worker Pipeline Setup) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 377 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 377 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 377 Td (9/3/26) Tj ET
+BT /F1 8 Tf 680 377 Td (9/7/26) Tj ET
+0.78 0.85 0.95 rg
+1032.97 374.00 47.25 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1032.97 374.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1035.97 378.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 349 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 349 m 1600 349 l S
+740.0 349 m 740.0 371 l S
+806.2 349 m 806.2 371 l S
+872.3 349 m 872.3 371 l S
+938.5 349 m 938.5 371 l S
+1004.6 349 m 1004.6 371 l S
+1070.8 349 m 1070.8 371 l S
+1136.9 349 m 1136.9 371 l S
+1203.1 349 m 1203.1 371 l S
+1269.2 349 m 1269.2 371 l S
+1335.4 349 m 1335.4 371 l S
+1401.5 349 m 1401.5 371 l S
+1467.7 349 m 1467.7 371 l S
+1533.8 349 m 1533.8 371 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 355 Td (Data Contracts & Worker IPC Message Protocol) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 355 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 355 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 355 Td (9/4/26) Tj ET
+BT /F1 8 Tf 680 355 Td (9/7/26) Tj ET
+0.78 0.85 0.95 rg
+1042.42 352.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1042.42 352.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1045.42 356.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 327 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 327 m 1600 327 l S
+740.0 327 m 740.0 349 l S
+806.2 327 m 806.2 349 l S
+872.3 327 m 872.3 349 l S
+938.5 327 m 938.5 349 l S
+1004.6 327 m 1004.6 349 l S
+1070.8 327 m 1070.8 349 l S
+1136.9 327 m 1136.9 349 l S
+1203.1 327 m 1203.1 349 l S
+1269.2 327 m 1269.2 349 l S
+1335.4 327 m 1335.4 349 l S
+1401.5 327 m 1401.5 349 l S
+1467.7 327 m 1467.7 349 l S
+1533.8 327 m 1533.8 349 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 333 Td (Offline Inference Verification & Similarity Testing) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 333 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 333 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 333 Td (9/5/26) Tj ET
+BT /F1 8 Tf 680 333 Td (9/8/26) Tj ET
+0.78 0.85 0.95 rg
+1051.87 330.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1051.87 330.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1054.87 334.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 305 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 305 m 1600 305 l S
+740.0 305 m 740.0 327 l S
+806.2 305 m 806.2 327 l S
+872.3 305 m 872.3 327 l S
+938.5 305 m 938.5 327 l S
+1004.6 305 m 1004.6 327 l S
+1070.8 305 m 1070.8 327 l S
+1136.9 305 m 1136.9 327 l S
+1203.1 305 m 1203.1 327 l S
+1269.2 305 m 1269.2 327 l S
+1335.4 305 m 1335.4 327 l S
+1401.5 305 m 1401.5 327 l S
+1467.7 305 m 1467.7 327 l S
+1533.8 305 m 1533.8 327 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 311 Td (Demonstration Planning & Overview Review) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 311 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 311 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 311 Td (9/5/26) Tj ET
+BT /F1 8 Tf 680 311 Td (9/8/26) Tj ET
+0.78 0.85 0.95 rg
+1051.87 308.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1051.87 308.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1054.87 312.00 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 9 Tf 50 40 Td (Meridian Spatial Cartographer  |  Generated for TIET UCS503P Project Review  |  Weeks 1 to 11 Synchronized) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 19559 >>
+stream
+1 1 1 rg
+0 0 1650.98 1166.667 re f
+0.1 0.15 0.25 rg
+BT /F2 20 Tf 50 1100 Td (Meridian Spatial Cartographer) Tj ET
+0.3 0.35 0.45 rg
+BT /F1 12 Tf 50 1080 Td (UCS503P: Software Engineering (TIET)  |  Project Schedule & Milestone Tracking) Tj ET
+0.2 0.25 0.35 rg
+BT /F1 11 Tf 50 1055 Td (Project Start: Wed, 8/5/2026     Today: Tue, 10/27/2026     Display Week: 1     Page: 2 of 3) Tj ET
+BT /F2 11 Tf 600 1055 Td (Assignee: Rahul Dadwal \(Lead\), Jyotsna Sachdeva, Bisman Singh Rai) Tj ET
+0.15 0.2 0.3 rg
+50 980 1550 30 re f
+1 1 1 rg
+BT /F2 10 Tf 60 990 Td (TASK) Tj ET
+BT /F2 10 Tf 415 990 Td (ASSIGNED TO) Tj ET
+BT /F2 10 Tf 545 990 Td (PROGRESS) Tj ET
+BT /F2 10 Tf 615 990 Td (START) Tj ET
+BT /F2 10 Tf 680 990 Td (END) Tj ET
+BT /F2 8 Tf 744.0 996 Td (Aug 03) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+740.0 980 m 740.0 1010 l S
+BT /F2 8 Tf 810.2 996 Td (Aug 10) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+806.2 980 m 806.2 1010 l S
+BT /F2 8 Tf 876.3 996 Td (Aug 17) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+872.3 980 m 872.3 1010 l S
+BT /F2 8 Tf 942.5 996 Td (Aug 24) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+938.5 980 m 938.5 1010 l S
+BT /F2 8 Tf 1008.6 996 Td (Aug 31) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1004.6 980 m 1004.6 1010 l S
+BT /F2 8 Tf 1074.8 996 Td (Sep 07) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1070.8 980 m 1070.8 1010 l S
+BT /F2 8 Tf 1140.9 996 Td (Sep 14) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1136.9 980 m 1136.9 1010 l S
+BT /F2 8 Tf 1207.1 996 Td (Sep 21) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1203.1 980 m 1203.1 1010 l S
+BT /F2 8 Tf 1273.2 996 Td (Sep 28) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1269.2 980 m 1269.2 1010 l S
+BT /F2 8 Tf 1339.4 996 Td (Oct 05) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1335.4 980 m 1335.4 1010 l S
+BT /F2 8 Tf 1405.5 996 Td (Oct 12) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1401.5 980 m 1401.5 1010 l S
+BT /F2 8 Tf 1471.7 996 Td (Oct 19) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1467.7 980 m 1467.7 1010 l S
+BT /F2 8 Tf 1537.8 996 Td (Oct 26) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1533.8 980 m 1533.8 1010 l S
+0.2 0.25 0.35 rg
+50 965 1550 15 re f
+0.8 0.85 0.9 rg
+BT /F1 7 Tf 742.0 968 Td (M) Tj ET
+BT /F1 7 Tf 751.5 968 Td (T) Tj ET
+BT /F1 7 Tf 760.9 968 Td (W) Tj ET
+BT /F1 7 Tf 770.4 968 Td (T) Tj ET
+BT /F1 7 Tf 779.8 968 Td (F) Tj ET
+BT /F1 7 Tf 789.3 968 Td (S) Tj ET
+BT /F1 7 Tf 798.7 968 Td (S) Tj ET
+BT /F1 7 Tf 808.2 968 Td (M) Tj ET
+BT /F1 7 Tf 817.6 968 Td (T) Tj ET
+BT /F1 7 Tf 827.1 968 Td (W) Tj ET
+BT /F1 7 Tf 836.5 968 Td (T) Tj ET
+BT /F1 7 Tf 846.0 968 Td (F) Tj ET
+BT /F1 7 Tf 855.4 968 Td (S) Tj ET
+BT /F1 7 Tf 864.9 968 Td (S) Tj ET
+BT /F1 7 Tf 874.3 968 Td (M) Tj ET
+BT /F1 7 Tf 883.8 968 Td (T) Tj ET
+BT /F1 7 Tf 893.2 968 Td (W) Tj ET
+BT /F1 7 Tf 902.7 968 Td (T) Tj ET
+BT /F1 7 Tf 912.1 968 Td (F) Tj ET
+BT /F1 7 Tf 921.6 968 Td (S) Tj ET
+BT /F1 7 Tf 931.0 968 Td (S) Tj ET
+BT /F1 7 Tf 940.5 968 Td (M) Tj ET
+BT /F1 7 Tf 949.9 968 Td (T) Tj ET
+BT /F1 7 Tf 959.4 968 Td (W) Tj ET
+BT /F1 7 Tf 968.8 968 Td (T) Tj ET
+BT /F1 7 Tf 978.3 968 Td (F) Tj ET
+BT /F1 7 Tf 987.7 968 Td (S) Tj ET
+BT /F1 7 Tf 997.2 968 Td (S) Tj ET
+BT /F1 7 Tf 1006.6 968 Td (M) Tj ET
+BT /F1 7 Tf 1016.1 968 Td (T) Tj ET
+BT /F1 7 Tf 1025.5 968 Td (W) Tj ET
+BT /F1 7 Tf 1035.0 968 Td (T) Tj ET
+BT /F1 7 Tf 1044.4 968 Td (F) Tj ET
+BT /F1 7 Tf 1053.9 968 Td (S) Tj ET
+BT /F1 7 Tf 1063.3 968 Td (S) Tj ET
+BT /F1 7 Tf 1072.8 968 Td (M) Tj ET
+BT /F1 7 Tf 1082.2 968 Td (T) Tj ET
+BT /F1 7 Tf 1091.7 968 Td (W) Tj ET
+BT /F1 7 Tf 1101.1 968 Td (T) Tj ET
+BT /F1 7 Tf 1110.6 968 Td (F) Tj ET
+BT /F1 7 Tf 1120.0 968 Td (S) Tj ET
+BT /F1 7 Tf 1129.5 968 Td (S) Tj ET
+BT /F1 7 Tf 1138.9 968 Td (M) Tj ET
+BT /F1 7 Tf 1148.4 968 Td (T) Tj ET
+BT /F1 7 Tf 1157.8 968 Td (W) Tj ET
+BT /F1 7 Tf 1167.3 968 Td (T) Tj ET
+BT /F1 7 Tf 1176.7 968 Td (F) Tj ET
+BT /F1 7 Tf 1186.2 968 Td (S) Tj ET
+BT /F1 7 Tf 1195.6 968 Td (S) Tj ET
+BT /F1 7 Tf 1205.1 968 Td (M) Tj ET
+BT /F1 7 Tf 1214.5 968 Td (T) Tj ET
+BT /F1 7 Tf 1224.0 968 Td (W) Tj ET
+BT /F1 7 Tf 1233.4 968 Td (T) Tj ET
+BT /F1 7 Tf 1242.9 968 Td (F) Tj ET
+BT /F1 7 Tf 1252.3 968 Td (S) Tj ET
+BT /F1 7 Tf 1261.8 968 Td (S) Tj ET
+BT /F1 7 Tf 1271.2 968 Td (M) Tj ET
+BT /F1 7 Tf 1280.7 968 Td (T) Tj ET
+BT /F1 7 Tf 1290.1 968 Td (W) Tj ET
+BT /F1 7 Tf 1299.6 968 Td (T) Tj ET
+BT /F1 7 Tf 1309.0 968 Td (F) Tj ET
+BT /F1 7 Tf 1318.5 968 Td (S) Tj ET
+BT /F1 7 Tf 1327.9 968 Td (S) Tj ET
+BT /F1 7 Tf 1337.4 968 Td (M) Tj ET
+BT /F1 7 Tf 1346.8 968 Td (T) Tj ET
+BT /F1 7 Tf 1356.3 968 Td (W) Tj ET
+BT /F1 7 Tf 1365.7 968 Td (T) Tj ET
+BT /F1 7 Tf 1375.2 968 Td (F) Tj ET
+BT /F1 7 Tf 1384.6 968 Td (S) Tj ET
+BT /F1 7 Tf 1394.1 968 Td (S) Tj ET
+BT /F1 7 Tf 1403.5 968 Td (M) Tj ET
+BT /F1 7 Tf 1413.0 968 Td (T) Tj ET
+BT /F1 7 Tf 1422.4 968 Td (W) Tj ET
+BT /F1 7 Tf 1431.9 968 Td (T) Tj ET
+BT /F1 7 Tf 1441.3 968 Td (F) Tj ET
+BT /F1 7 Tf 1450.8 968 Td (S) Tj ET
+BT /F1 7 Tf 1460.2 968 Td (S) Tj ET
+BT /F1 7 Tf 1469.7 968 Td (M) Tj ET
+BT /F1 7 Tf 1479.1 968 Td (T) Tj ET
+BT /F1 7 Tf 1488.6 968 Td (W) Tj ET
+BT /F1 7 Tf 1498.0 968 Td (T) Tj ET
+BT /F1 7 Tf 1507.5 968 Td (F) Tj ET
+BT /F1 7 Tf 1516.9 968 Td (S) Tj ET
+BT /F1 7 Tf 1526.4 968 Td (S) Tj ET
+BT /F1 7 Tf 1535.8 968 Td (M) Tj ET
+BT /F1 7 Tf 1545.3 968 Td (T) Tj ET
+BT /F1 7 Tf 1554.7 968 Td (W) Tj ET
+BT /F1 7 Tf 1564.2 968 Td (T) Tj ET
+BT /F1 7 Tf 1573.6 968 Td (F) Tj ET
+BT /F1 7 Tf 1583.1 968 Td (S) Tj ET
+BT /F1 7 Tf 1592.5 968 Td (S) Tj ET
+0.99 0.84 0.71 rg
+50 943 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 949 Td (Phase 6: Activity Diagrams, Architecture Implementation & Prototype Report \(Week 6\)) Tj ET
+0.98 0.98 0.99 rg
+50 921 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 921 m 1600 921 l S
+740.0 921 m 740.0 943 l S
+806.2 921 m 806.2 943 l S
+872.3 921 m 872.3 943 l S
+938.5 921 m 938.5 943 l S
+1004.6 921 m 1004.6 943 l S
+1070.8 921 m 1070.8 943 l S
+1136.9 921 m 1136.9 943 l S
+1203.1 921 m 1203.1 943 l S
+1269.2 921 m 1269.2 943 l S
+1335.4 921 m 1335.4 943 l S
+1401.5 921 m 1401.5 943 l S
+1467.7 921 m 1467.7 943 l S
+1533.8 921 m 1533.8 943 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 927 Td (Activity Diagram & Swimlane Workflow Modeling) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 927 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 927 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 927 Td (9/9/26) Tj ET
+BT /F1 8 Tf 680 927 Td (9/12/26) Tj ET
+0.99 0.84 0.71 rg
+1089.67 924.00 37.80 16.00 re f
+0.79 0.67 0.57 RG 0.8 w
+1089.67 924.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1092.67 928.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 899 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 899 m 1600 899 l S
+740.0 899 m 740.0 921 l S
+806.2 899 m 806.2 921 l S
+872.3 899 m 872.3 921 l S
+938.5 899 m 938.5 921 l S
+1004.6 899 m 1004.6 921 l S
+1070.8 899 m 1070.8 921 l S
+1136.9 899 m 1136.9 921 l S
+1203.1 899 m 1203.1 921 l S
+1269.2 899 m 1269.2 921 l S
+1335.4 899 m 1335.4 921 l S
+1401.5 899 m 1401.5 921 l S
+1467.7 899 m 1467.7 921 l S
+1533.8 899 m 1533.8 921 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 905 Td (Worker Pipeline Optimization & Memory Management) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 905 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 905 Td (90%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 905 Td (9/10/26) Tj ET
+BT /F1 8 Tf 680 905 Td (9/15/26) Tj ET
+0.99 0.84 0.71 rg
+1099.12 902.00 56.70 16.00 re f
+0.79 0.67 0.57 RG 0.8 w
+1099.12 902.00 56.70 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1102.12 906.00 Td (90%) Tj ET
+0.98 0.98 0.99 rg
+50 877 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 877 m 1600 877 l S
+740.0 877 m 740.0 899 l S
+806.2 877 m 806.2 899 l S
+872.3 877 m 872.3 899 l S
+938.5 877 m 938.5 899 l S
+1004.6 877 m 1004.6 899 l S
+1070.8 877 m 1070.8 899 l S
+1136.9 877 m 1136.9 899 l S
+1203.1 877 m 1203.1 899 l S
+1269.2 877 m 1269.2 899 l S
+1335.4 877 m 1335.4 899 l S
+1401.5 877 m 1401.5 899 l S
+1467.7 877 m 1467.7 899 l S
+1533.8 877 m 1533.8 899 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 883 Td (Prototype Stage Report \(Technical Architecture & Benchmarks\)) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 883 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 883 Td (95%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 883 Td (9/12/26) Tj ET
+BT /F1 8 Tf 680 883 Td (9/15/26) Tj ET
+0.99 0.84 0.71 rg
+1118.02 880.00 37.80 16.00 re f
+0.79 0.67 0.57 RG 0.8 w
+1118.02 880.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1121.02 884.00 Td (95%) Tj ET
+0.98 0.98 0.99 rg
+50 855 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 855 m 1600 855 l S
+740.0 855 m 740.0 877 l S
+806.2 855 m 806.2 877 l S
+872.3 855 m 872.3 877 l S
+938.5 855 m 938.5 877 l S
+1004.6 855 m 1004.6 877 l S
+1070.8 855 m 1070.8 877 l S
+1136.9 855 m 1136.9 877 l S
+1203.1 855 m 1203.1 877 l S
+1269.2 855 m 1269.2 877 l S
+1335.4 855 m 1335.4 877 l S
+1401.5 855 m 1401.5 877 l S
+1467.7 855 m 1467.7 877 l S
+1533.8 855 m 1533.8 877 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 861 Td (Entity-Relationship \(ER\) Storage Schema Modeling) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 861 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 861 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 861 Td (9/9/26) Tj ET
+BT /F1 8 Tf 680 861 Td (9/12/26) Tj ET
+0.99 0.84 0.71 rg
+1089.67 858.00 37.80 16.00 re f
+0.79 0.67 0.57 RG 0.8 w
+1089.67 858.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1092.67 862.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 833 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 833 m 1600 833 l S
+740.0 833 m 740.0 855 l S
+806.2 833 m 806.2 855 l S
+872.3 833 m 872.3 855 l S
+938.5 833 m 938.5 855 l S
+1004.6 833 m 1004.6 855 l S
+1070.8 833 m 1070.8 855 l S
+1136.9 833 m 1136.9 855 l S
+1203.1 833 m 1203.1 855 l S
+1269.2 833 m 1269.2 855 l S
+1335.4 833 m 1335.4 855 l S
+1401.5 833 m 1401.5 855 l S
+1467.7 833 m 1467.7 855 l S
+1533.8 833 m 1533.8 855 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 839 Td (Offline Latency Profiling & Multi-Sentence Validation) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 839 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 839 Td (90%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 839 Td (9/11/26) Tj ET
+BT /F1 8 Tf 680 839 Td (9/14/26) Tj ET
+0.99 0.84 0.71 rg
+1108.57 836.00 37.80 16.00 re f
+0.79 0.67 0.57 RG 0.8 w
+1108.57 836.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1111.57 840.00 Td (90%) Tj ET
+0.98 0.98 0.99 rg
+50 811 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 811 m 1600 811 l S
+740.0 811 m 740.0 833 l S
+806.2 811 m 806.2 833 l S
+872.3 811 m 872.3 833 l S
+938.5 811 m 938.5 833 l S
+1004.6 811 m 1004.6 833 l S
+1070.8 811 m 1070.8 833 l S
+1136.9 811 m 1136.9 833 l S
+1203.1 811 m 1203.1 833 l S
+1269.2 811 m 1269.2 833 l S
+1335.4 811 m 1335.4 833 l S
+1401.5 811 m 1401.5 833 l S
+1467.7 811 m 1467.7 833 l S
+1533.8 811 m 1533.8 833 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 817 Td (Prototype Presentation Technical Architecture Slides) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 817 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 817 Td (95%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 817 Td (9/12/26) Tj ET
+BT /F1 8 Tf 680 817 Td (9/15/26) Tj ET
+0.99 0.84 0.71 rg
+1118.02 814.00 37.80 16.00 re f
+0.79 0.67 0.57 RG 0.8 w
+1118.02 814.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1121.02 818.00 Td (95%) Tj ET
+0.98 0.98 0.99 rg
+50 789 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 789 m 1600 789 l S
+740.0 789 m 740.0 811 l S
+806.2 789 m 806.2 811 l S
+872.3 789 m 872.3 811 l S
+938.5 789 m 938.5 811 l S
+1004.6 789 m 1004.6 811 l S
+1070.8 789 m 1070.8 811 l S
+1136.9 789 m 1136.9 811 l S
+1203.1 789 m 1203.1 811 l S
+1269.2 789 m 1269.2 811 l S
+1335.4 789 m 1335.4 811 l S
+1401.5 789 m 1401.5 811 l S
+1467.7 789 m 1467.7 811 l S
+1533.8 789 m 1533.8 811 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 795 Td (Presentation Assembly & Slide Formatting) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 795 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 795 Td (95%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 795 Td (9/13/26) Tj ET
+BT /F1 8 Tf 680 795 Td (9/15/26) Tj ET
+0.99 0.84 0.71 rg
+1127.47 792.00 28.35 16.00 re f
+0.79 0.67 0.57 RG 0.8 w
+1127.47 792.00 28.35 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1130.47 796.00 Td (95%) Tj ET
+0.99 0.91 0.85 rg
+50 767 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 773 Td (Phase 7: Mid-Semester Evaluation & Prototype Defense \(Week 7\)) Tj ET
+0.98 0.98 0.99 rg
+50 745 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 745 m 1600 745 l S
+740.0 745 m 740.0 767 l S
+806.2 745 m 806.2 767 l S
+872.3 745 m 872.3 767 l S
+938.5 745 m 938.5 767 l S
+1004.6 745 m 1004.6 767 l S
+1070.8 745 m 1070.8 767 l S
+1136.9 745 m 1136.9 767 l S
+1203.1 745 m 1203.1 767 l S
+1269.2 745 m 1269.2 767 l S
+1335.4 745 m 1335.4 767 l S
+1401.5 745 m 1401.5 767 l S
+1467.7 745 m 1467.7 767 l S
+1533.8 745 m 1533.8 767 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 751 Td (Live Prototype Demonstration & WASM Execution Defense) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 751 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 751 Td (95%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 751 Td (9/16/26) Tj ET
+BT /F1 8 Tf 680 751 Td (9/20/26) Tj ET
+0.99 0.91 0.85 rg
+1155.82 748.00 47.25 16.00 re f
+0.79 0.73 0.68 RG 0.8 w
+1155.82 748.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1158.82 752.00 Td (95%) Tj ET
+0.98 0.98 0.99 rg
+50 723 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 723 m 1600 723 l S
+740.0 723 m 740.0 745 l S
+806.2 723 m 806.2 745 l S
+872.3 723 m 872.3 745 l S
+938.5 723 m 938.5 745 l S
+1004.6 723 m 1004.6 745 l S
+1070.8 723 m 1070.8 745 l S
+1136.9 723 m 1136.9 745 l S
+1203.1 723 m 1203.1 745 l S
+1269.2 723 m 1269.2 745 l S
+1335.4 723 m 1335.4 745 l S
+1401.5 723 m 1401.5 745 l S
+1467.7 723 m 1467.7 745 l S
+1533.8 723 m 1533.8 745 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 729 Td (Architecture Modeling & DFD/ER Data Flow Defense) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 729 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 729 Td (95%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 729 Td (9/16/26) Tj ET
+BT /F1 8 Tf 680 729 Td (9/20/26) Tj ET
+0.99 0.91 0.85 rg
+1155.82 726.00 47.25 16.00 re f
+0.79 0.73 0.68 RG 0.8 w
+1155.82 726.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1158.82 730.00 Td (95%) Tj ET
+0.98 0.98 0.99 rg
+50 701 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 701 m 1600 701 l S
+740.0 701 m 740.0 723 l S
+806.2 701 m 806.2 723 l S
+872.3 701 m 872.3 723 l S
+938.5 701 m 938.5 723 l S
+1004.6 701 m 1004.6 723 l S
+1070.8 701 m 1070.8 723 l S
+1136.9 701 m 1136.9 723 l S
+1203.1 701 m 1203.1 723 l S
+1269.2 701 m 1269.2 723 l S
+1335.4 701 m 1335.4 723 l S
+1401.5 701 m 1401.5 723 l S
+1467.7 701 m 1467.7 723 l S
+1533.8 701 m 1533.8 723 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 707 Td (Evaluation Presentation Delivery & Session Coordination) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 707 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 707 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 707 Td (9/16/26) Tj ET
+BT /F1 8 Tf 680 707 Td (9/21/26) Tj ET
+0.99 0.91 0.85 rg
+1155.82 704.00 56.70 16.00 re f
+0.79 0.73 0.68 RG 0.8 w
+1155.82 704.00 56.70 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1158.82 708.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 679 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 679 m 1600 679 l S
+740.0 679 m 740.0 701 l S
+806.2 679 m 806.2 701 l S
+872.3 679 m 872.3 701 l S
+938.5 679 m 938.5 701 l S
+1004.6 679 m 1004.6 701 l S
+1070.8 679 m 1070.8 701 l S
+1136.9 679 m 1136.9 701 l S
+1203.1 679 m 1203.1 701 l S
+1269.2 679 m 1269.2 701 l S
+1335.4 679 m 1335.4 701 l S
+1401.5 679 m 1401.5 701 l S
+1467.7 679 m 1467.7 701 l S
+1533.8 679 m 1533.8 701 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 685 Td (Evaluator Question Logging & Feedback Synthesis) Tj ET
+0.1 0.45 0.2 rg
+BT /F2 8.5 Tf 415 685 Td (Team \(All Members\)) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 685 Td (90%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 685 Td (9/19/26) Tj ET
+BT /F1 8 Tf 680 685 Td (9/22/26) Tj ET
+0.99 0.91 0.85 rg
+1184.18 682.00 37.80 16.00 re f
+0.79 0.73 0.68 RG 0.8 w
+1184.18 682.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1187.18 686.00 Td (90%) Tj ET
+0.85 0.85 0.85 rg
+50 657 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 663 Td (Phase 8: Mid-Semester Examination Period \(Week 8\)) Tj ET
+0.98 0.98 0.99 rg
+50 635 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 635 m 1600 635 l S
+740.0 635 m 740.0 657 l S
+806.2 635 m 806.2 657 l S
+872.3 635 m 872.3 657 l S
+938.5 635 m 938.5 657 l S
+1004.6 635 m 1004.6 657 l S
+1070.8 635 m 1070.8 657 l S
+1136.9 635 m 1136.9 657 l S
+1203.1 635 m 1203.1 657 l S
+1269.2 635 m 1269.2 657 l S
+1335.4 635 m 1335.4 657 l S
+1401.5 635 m 1401.5 657 l S
+1467.7 635 m 1467.7 657 l S
+1533.8 635 m 1533.8 657 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 641 Td (Mid-Semester Theory & Practical Examinations) Tj ET
+0.1 0.45 0.2 rg
+BT /F2 8.5 Tf 415 641 Td (Team \(All Members\)) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 641 Td (100%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 641 Td (9/23/26) Tj ET
+BT /F1 8 Tf 680 641 Td (10/4/26) Tj ET
+0.85 0.85 0.85 rg
+1221.98 638.00 113.41 16.00 re f
+0.68 0.68 0.68 RG 0.8 w
+1221.98 638.00 113.41 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1224.98 642.00 Td (100%) Tj ET
+0.98 0.98 0.99 rg
+50 613 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 613 m 1600 613 l S
+740.0 613 m 740.0 635 l S
+806.2 613 m 806.2 635 l S
+872.3 613 m 872.3 635 l S
+938.5 613 m 938.5 635 l S
+1004.6 613 m 1004.6 635 l S
+1070.8 613 m 1070.8 635 l S
+1136.9 613 m 1136.9 635 l S
+1203.1 613 m 1203.1 635 l S
+1269.2 613 m 1269.2 635 l S
+1335.4 613 m 1335.4 635 l S
+1401.5 613 m 1401.5 635 l S
+1467.7 613 m 1467.7 635 l S
+1533.8 613 m 1533.8 635 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 619 Td (Technical Architecture Retrospective & Milestone 2 Scope) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 619 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 619 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 619 Td (10/4/26) Tj ET
+BT /F1 8 Tf 680 619 Td (10/7/26) Tj ET
+0.85 0.85 0.85 rg
+1325.93 616.00 37.80 16.00 re f
+0.68 0.68 0.68 RG 0.8 w
+1325.93 616.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1328.93 620.00 Td (85%) Tj ET
+0.98 0.98 0.99 rg
+50 591 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 591 m 1600 591 l S
+740.0 591 m 740.0 613 l S
+806.2 591 m 806.2 613 l S
+872.3 591 m 872.3 613 l S
+938.5 591 m 938.5 613 l S
+1004.6 591 m 1004.6 613 l S
+1070.8 591 m 1070.8 613 l S
+1136.9 591 m 1136.9 613 l S
+1203.1 591 m 1203.1 613 l S
+1269.2 591 m 1269.2 613 l S
+1335.4 591 m 1335.4 613 l S
+1401.5 591 m 1401.5 613 l S
+1467.7 591 m 1467.7 613 l S
+1533.8 591 m 1533.8 613 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 597 Td (IndexedDB Scalability & Storage Requirements Review) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 597 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 597 Td (80%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 597 Td (10/4/26) Tj ET
+BT /F1 8 Tf 680 597 Td (10/7/26) Tj ET
+0.85 0.85 0.85 rg
+1325.93 594.00 37.80 16.00 re f
+0.68 0.68 0.68 RG 0.8 w
+1325.93 594.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1328.93 598.00 Td (80%) Tj ET
+0.98 0.98 0.99 rg
+50 569 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 569 m 1600 569 l S
+740.0 569 m 740.0 591 l S
+806.2 569 m 806.2 591 l S
+872.3 569 m 872.3 591 l S
+938.5 569 m 938.5 591 l S
+1004.6 569 m 1004.6 591 l S
+1070.8 569 m 1070.8 591 l S
+1136.9 569 m 1136.9 591 l S
+1203.1 569 m 1203.1 591 l S
+1269.2 569 m 1269.2 591 l S
+1335.4 569 m 1335.4 591 l S
+1401.5 569 m 1401.5 591 l S
+1467.7 569 m 1467.7 591 l S
+1533.8 569 m 1533.8 591 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 575 Td (Presentation Assets Organization & Archive Management) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 575 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 575 Td (90%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 575 Td (10/4/26) Tj ET
+BT /F1 8 Tf 680 575 Td (10/7/26) Tj ET
+0.85 0.85 0.85 rg
+1325.93 572.00 37.80 16.00 re f
+0.68 0.68 0.68 RG 0.8 w
+1325.93 572.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1328.93 576.00 Td (90%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 9 Tf 50 40 Td (Meridian Spatial Cartographer  |  Generated for TIET UCS503P Project Review  |  Weeks 1 to 11 Synchronized) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Length 30801 >>
+stream
+1 1 1 rg
+0 0 1650.98 1166.667 re f
+0.1 0.15 0.25 rg
+BT /F2 20 Tf 50 1100 Td (Meridian Spatial Cartographer) Tj ET
+0.3 0.35 0.45 rg
+BT /F1 12 Tf 50 1080 Td (UCS503P: Software Engineering (TIET)  |  Project Schedule & Milestone Tracking) Tj ET
+0.2 0.25 0.35 rg
+BT /F1 11 Tf 50 1055 Td (Project Start: Wed, 8/5/2026     Today: Tue, 10/27/2026     Display Week: 1     Page: 3 of 3) Tj ET
+BT /F2 11 Tf 600 1055 Td (Assignee: Rahul Dadwal \(Lead\), Jyotsna Sachdeva, Bisman Singh Rai) Tj ET
+0.15 0.2 0.3 rg
+50 980 1550 30 re f
+1 1 1 rg
+BT /F2 10 Tf 60 990 Td (TASK) Tj ET
+BT /F2 10 Tf 415 990 Td (ASSIGNED TO) Tj ET
+BT /F2 10 Tf 545 990 Td (PROGRESS) Tj ET
+BT /F2 10 Tf 615 990 Td (START) Tj ET
+BT /F2 10 Tf 680 990 Td (END) Tj ET
+BT /F2 8 Tf 744.0 996 Td (Aug 03) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+740.0 980 m 740.0 1010 l S
+BT /F2 8 Tf 810.2 996 Td (Aug 10) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+806.2 980 m 806.2 1010 l S
+BT /F2 8 Tf 876.3 996 Td (Aug 17) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+872.3 980 m 872.3 1010 l S
+BT /F2 8 Tf 942.5 996 Td (Aug 24) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+938.5 980 m 938.5 1010 l S
+BT /F2 8 Tf 1008.6 996 Td (Aug 31) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1004.6 980 m 1004.6 1010 l S
+BT /F2 8 Tf 1074.8 996 Td (Sep 07) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1070.8 980 m 1070.8 1010 l S
+BT /F2 8 Tf 1140.9 996 Td (Sep 14) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1136.9 980 m 1136.9 1010 l S
+BT /F2 8 Tf 1207.1 996 Td (Sep 21) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1203.1 980 m 1203.1 1010 l S
+BT /F2 8 Tf 1273.2 996 Td (Sep 28) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1269.2 980 m 1269.2 1010 l S
+BT /F2 8 Tf 1339.4 996 Td (Oct 05) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1335.4 980 m 1335.4 1010 l S
+BT /F2 8 Tf 1405.5 996 Td (Oct 12) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1401.5 980 m 1401.5 1010 l S
+BT /F2 8 Tf 1471.7 996 Td (Oct 19) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1467.7 980 m 1467.7 1010 l S
+BT /F2 8 Tf 1537.8 996 Td (Oct 26) Tj ET
+0.3 0.35 0.45 RG 0.5 w
+1533.8 980 m 1533.8 1010 l S
+0.2 0.25 0.35 rg
+50 965 1550 15 re f
+0.8 0.85 0.9 rg
+BT /F1 7 Tf 742.0 968 Td (M) Tj ET
+BT /F1 7 Tf 751.5 968 Td (T) Tj ET
+BT /F1 7 Tf 760.9 968 Td (W) Tj ET
+BT /F1 7 Tf 770.4 968 Td (T) Tj ET
+BT /F1 7 Tf 779.8 968 Td (F) Tj ET
+BT /F1 7 Tf 789.3 968 Td (S) Tj ET
+BT /F1 7 Tf 798.7 968 Td (S) Tj ET
+BT /F1 7 Tf 808.2 968 Td (M) Tj ET
+BT /F1 7 Tf 817.6 968 Td (T) Tj ET
+BT /F1 7 Tf 827.1 968 Td (W) Tj ET
+BT /F1 7 Tf 836.5 968 Td (T) Tj ET
+BT /F1 7 Tf 846.0 968 Td (F) Tj ET
+BT /F1 7 Tf 855.4 968 Td (S) Tj ET
+BT /F1 7 Tf 864.9 968 Td (S) Tj ET
+BT /F1 7 Tf 874.3 968 Td (M) Tj ET
+BT /F1 7 Tf 883.8 968 Td (T) Tj ET
+BT /F1 7 Tf 893.2 968 Td (W) Tj ET
+BT /F1 7 Tf 902.7 968 Td (T) Tj ET
+BT /F1 7 Tf 912.1 968 Td (F) Tj ET
+BT /F1 7 Tf 921.6 968 Td (S) Tj ET
+BT /F1 7 Tf 931.0 968 Td (S) Tj ET
+BT /F1 7 Tf 940.5 968 Td (M) Tj ET
+BT /F1 7 Tf 949.9 968 Td (T) Tj ET
+BT /F1 7 Tf 959.4 968 Td (W) Tj ET
+BT /F1 7 Tf 968.8 968 Td (T) Tj ET
+BT /F1 7 Tf 978.3 968 Td (F) Tj ET
+BT /F1 7 Tf 987.7 968 Td (S) Tj ET
+BT /F1 7 Tf 997.2 968 Td (S) Tj ET
+BT /F1 7 Tf 1006.6 968 Td (M) Tj ET
+BT /F1 7 Tf 1016.1 968 Td (T) Tj ET
+BT /F1 7 Tf 1025.5 968 Td (W) Tj ET
+BT /F1 7 Tf 1035.0 968 Td (T) Tj ET
+BT /F1 7 Tf 1044.4 968 Td (F) Tj ET
+BT /F1 7 Tf 1053.9 968 Td (S) Tj ET
+BT /F1 7 Tf 1063.3 968 Td (S) Tj ET
+BT /F1 7 Tf 1072.8 968 Td (M) Tj ET
+BT /F1 7 Tf 1082.2 968 Td (T) Tj ET
+BT /F1 7 Tf 1091.7 968 Td (W) Tj ET
+BT /F1 7 Tf 1101.1 968 Td (T) Tj ET
+BT /F1 7 Tf 1110.6 968 Td (F) Tj ET
+BT /F1 7 Tf 1120.0 968 Td (S) Tj ET
+BT /F1 7 Tf 1129.5 968 Td (S) Tj ET
+BT /F1 7 Tf 1138.9 968 Td (M) Tj ET
+BT /F1 7 Tf 1148.4 968 Td (T) Tj ET
+BT /F1 7 Tf 1157.8 968 Td (W) Tj ET
+BT /F1 7 Tf 1167.3 968 Td (T) Tj ET
+BT /F1 7 Tf 1176.7 968 Td (F) Tj ET
+BT /F1 7 Tf 1186.2 968 Td (S) Tj ET
+BT /F1 7 Tf 1195.6 968 Td (S) Tj ET
+BT /F1 7 Tf 1205.1 968 Td (M) Tj ET
+BT /F1 7 Tf 1214.5 968 Td (T) Tj ET
+BT /F1 7 Tf 1224.0 968 Td (W) Tj ET
+BT /F1 7 Tf 1233.4 968 Td (T) Tj ET
+BT /F1 7 Tf 1242.9 968 Td (F) Tj ET
+BT /F1 7 Tf 1252.3 968 Td (S) Tj ET
+BT /F1 7 Tf 1261.8 968 Td (S) Tj ET
+BT /F1 7 Tf 1271.2 968 Td (M) Tj ET
+BT /F1 7 Tf 1280.7 968 Td (T) Tj ET
+BT /F1 7 Tf 1290.1 968 Td (W) Tj ET
+BT /F1 7 Tf 1299.6 968 Td (T) Tj ET
+BT /F1 7 Tf 1309.0 968 Td (F) Tj ET
+BT /F1 7 Tf 1318.5 968 Td (S) Tj ET
+BT /F1 7 Tf 1327.9 968 Td (S) Tj ET
+BT /F1 7 Tf 1337.4 968 Td (M) Tj ET
+BT /F1 7 Tf 1346.8 968 Td (T) Tj ET
+BT /F1 7 Tf 1356.3 968 Td (W) Tj ET
+BT /F1 7 Tf 1365.7 968 Td (T) Tj ET
+BT /F1 7 Tf 1375.2 968 Td (F) Tj ET
+BT /F1 7 Tf 1384.6 968 Td (S) Tj ET
+BT /F1 7 Tf 1394.1 968 Td (S) Tj ET
+BT /F1 7 Tf 1403.5 968 Td (M) Tj ET
+BT /F1 7 Tf 1413.0 968 Td (T) Tj ET
+BT /F1 7 Tf 1422.4 968 Td (W) Tj ET
+BT /F1 7 Tf 1431.9 968 Td (T) Tj ET
+BT /F1 7 Tf 1441.3 968 Td (F) Tj ET
+BT /F1 7 Tf 1450.8 968 Td (S) Tj ET
+BT /F1 7 Tf 1460.2 968 Td (S) Tj ET
+BT /F1 7 Tf 1469.7 968 Td (M) Tj ET
+BT /F1 7 Tf 1479.1 968 Td (T) Tj ET
+BT /F1 7 Tf 1488.6 968 Td (W) Tj ET
+BT /F1 7 Tf 1498.0 968 Td (T) Tj ET
+BT /F1 7 Tf 1507.5 968 Td (F) Tj ET
+BT /F1 7 Tf 1516.9 968 Td (S) Tj ET
+BT /F1 7 Tf 1526.4 968 Td (S) Tj ET
+BT /F1 7 Tf 1535.8 968 Td (M) Tj ET
+BT /F1 7 Tf 1545.3 968 Td (T) Tj ET
+BT /F1 7 Tf 1554.7 968 Td (W) Tj ET
+BT /F1 7 Tf 1564.2 968 Td (T) Tj ET
+BT /F1 7 Tf 1573.6 968 Td (F) Tj ET
+BT /F1 7 Tf 1583.1 968 Td (S) Tj ET
+BT /F1 7 Tf 1592.5 968 Td (S) Tj ET
+0.72 0.87 0.91 rg
+50 943 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 949 Td (Phase 9: Ingestion, Storage & Workflow Architecture Planning \(Week 9\)) Tj ET
+0.98 0.98 0.99 rg
+50 921 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 921 m 1600 921 l S
+740.0 921 m 740.0 943 l S
+806.2 921 m 806.2 943 l S
+872.3 921 m 872.3 943 l S
+938.5 921 m 938.5 943 l S
+1004.6 921 m 1004.6 943 l S
+1070.8 921 m 1070.8 943 l S
+1136.9 921 m 1136.9 943 l S
+1203.1 921 m 1203.1 943 l S
+1269.2 921 m 1269.2 943 l S
+1335.4 921 m 1335.4 943 l S
+1401.5 921 m 1401.5 943 l S
+1467.7 921 m 1467.7 943 l S
+1533.8 921 m 1533.8 943 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 927 Td (Readability DOM Parsing & Extension Extraction Research) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 927 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 927 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 927 Td (10/7/26) Tj ET
+BT /F1 8 Tf 680 927 Td (10/10/26) Tj ET
+0.72 0.87 0.91 rg
+1354.29 924.00 37.80 16.00 re f
+0.58 0.70 0.73 RG 0.8 w
+1354.29 924.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1357.29 928.00 Td (85%) Tj ET
+0.98 0.98 0.99 rg
+50 899 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 899 m 1600 899 l S
+740.0 899 m 740.0 921 l S
+806.2 899 m 806.2 921 l S
+872.3 899 m 872.3 921 l S
+938.5 899 m 938.5 921 l S
+1004.6 899 m 1004.6 921 l S
+1070.8 899 m 1070.8 921 l S
+1136.9 899 m 1136.9 921 l S
+1203.1 899 m 1203.1 921 l S
+1269.2 899 m 1269.2 921 l S
+1335.4 899 m 1335.4 921 l S
+1401.5 899 m 1401.5 921 l S
+1467.7 899 m 1467.7 921 l S
+1533.8 899 m 1533.8 921 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 905 Td (Background Service Worker IPC State Machine Design) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 905 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 905 Td (80%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 905 Td (10/9/26) Tj ET
+BT /F1 8 Tf 680 905 Td (10/12/26) Tj ET
+0.72 0.87 0.91 rg
+1373.19 902.00 37.80 16.00 re f
+0.58 0.70 0.73 RG 0.8 w
+1373.19 902.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1376.19 906.00 Td (80%) Tj ET
+0.98 0.98 0.99 rg
+50 877 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 877 m 1600 877 l S
+740.0 877 m 740.0 899 l S
+806.2 877 m 806.2 899 l S
+872.3 877 m 872.3 899 l S
+938.5 877 m 938.5 899 l S
+1004.6 877 m 1004.6 899 l S
+1070.8 877 m 1070.8 899 l S
+1136.9 877 m 1136.9 899 l S
+1203.1 877 m 1203.1 899 l S
+1269.2 877 m 1269.2 899 l S
+1335.4 877 m 1335.4 899 l S
+1401.5 877 m 1401.5 899 l S
+1467.7 877 m 1467.7 899 l S
+1533.8 877 m 1533.8 899 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 883 Td (Sliding-Window Tokenizer \(256w/50o\) Algorithm Formulation) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 883 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 883 Td (75%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 883 Td (10/10/26) Tj ET
+BT /F1 8 Tf 680 883 Td (10/13/26) Tj ET
+0.72 0.87 0.91 rg
+1382.64 880.00 37.80 16.00 re f
+0.58 0.70 0.73 RG 0.8 w
+1382.64 880.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1385.64 884.00 Td (75%) Tj ET
+0.98 0.98 0.99 rg
+50 855 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 855 m 1600 855 l S
+740.0 855 m 740.0 877 l S
+806.2 855 m 806.2 877 l S
+872.3 855 m 872.3 877 l S
+938.5 855 m 938.5 877 l S
+1004.6 855 m 1004.6 877 l S
+1070.8 855 m 1070.8 877 l S
+1136.9 855 m 1136.9 877 l S
+1203.1 855 m 1203.1 877 l S
+1269.2 855 m 1269.2 877 l S
+1335.4 855 m 1335.4 877 l S
+1401.5 855 m 1401.5 877 l S
+1467.7 855 m 1467.7 877 l S
+1533.8 855 m 1533.8 877 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 861 Td (Tiered Client-Side Persistence Architecture \(IndexedDB & OPFS\)) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 861 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 861 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 861 Td (10/7/26) Tj ET
+BT /F1 8 Tf 680 861 Td (10/11/26) Tj ET
+0.72 0.87 0.91 rg
+1354.29 858.00 47.25 16.00 re f
+0.58 0.70 0.73 RG 0.8 w
+1354.29 858.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1357.29 862.00 Td (85%) Tj ET
+0.98 0.98 0.99 rg
+50 833 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 833 m 1600 833 l S
+740.0 833 m 740.0 855 l S
+806.2 833 m 806.2 855 l S
+872.3 833 m 872.3 855 l S
+938.5 833 m 938.5 855 l S
+1004.6 833 m 1004.6 855 l S
+1070.8 833 m 1070.8 855 l S
+1136.9 833 m 1136.9 855 l S
+1203.1 833 m 1203.1 855 l S
+1269.2 833 m 1269.2 855 l S
+1335.4 833 m 1335.4 855 l S
+1401.5 833 m 1401.5 855 l S
+1467.7 833 m 1467.7 855 l S
+1533.8 833 m 1533.8 855 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 839 Td (Object Store Schemas & Composite Key Indexing Plan) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 839 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 839 Td (80%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 839 Td (10/9/26) Tj ET
+BT /F1 8 Tf 680 839 Td (10/12/26) Tj ET
+0.72 0.87 0.91 rg
+1373.19 836.00 37.80 16.00 re f
+0.58 0.70 0.73 RG 0.8 w
+1373.19 836.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1376.19 840.00 Td (80%) Tj ET
+0.98 0.98 0.99 rg
+50 811 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 811 m 1600 811 l S
+740.0 811 m 740.0 833 l S
+806.2 811 m 806.2 833 l S
+872.3 811 m 872.3 833 l S
+938.5 811 m 938.5 833 l S
+1004.6 811 m 1004.6 833 l S
+1070.8 811 m 1070.8 833 l S
+1136.9 811 m 1136.9 833 l S
+1203.1 811 m 1203.1 833 l S
+1269.2 811 m 1269.2 833 l S
+1335.4 811 m 1335.4 833 l S
+1401.5 811 m 1401.5 833 l S
+1467.7 811 m 1467.7 833 l S
+1533.8 811 m 1533.8 833 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 817 Td (Database Transaction Boundaries & Atomic Save Rollback Rules) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 817 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 817 Td (75%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 817 Td (10/11/26) Tj ET
+BT /F1 8 Tf 680 817 Td (10/13/26) Tj ET
+0.72 0.87 0.91 rg
+1392.09 814.00 28.35 16.00 re f
+0.58 0.70 0.73 RG 0.8 w
+1392.09 814.00 28.35 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1395.09 818.00 Td (75%) Tj ET
+0.98 0.98 0.99 rg
+50 789 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 789 m 1600 789 l S
+740.0 789 m 740.0 811 l S
+806.2 789 m 806.2 811 l S
+872.3 789 m 872.3 811 l S
+938.5 789 m 938.5 811 l S
+1004.6 789 m 1004.6 811 l S
+1070.8 789 m 1070.8 811 l S
+1136.9 789 m 1136.9 811 l S
+1203.1 789 m 1203.1 811 l S
+1269.2 789 m 1269.2 811 l S
+1335.4 789 m 1335.4 811 l S
+1401.5 789 m 1401.5 811 l S
+1467.7 789 m 1467.7 811 l S
+1533.8 789 m 1533.8 811 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 795 Td (Team Meeting Minutes & Sprint Schedule Alignment) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 795 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 795 Td (95%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 795 Td (10/7/26) Tj ET
+BT /F1 8 Tf 680 795 Td (10/10/26) Tj ET
+0.72 0.87 0.91 rg
+1354.29 792.00 37.80 16.00 re f
+0.58 0.70 0.73 RG 0.8 w
+1354.29 792.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1357.29 796.00 Td (95%) Tj ET
+0.98 0.98 0.99 rg
+50 767 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 767 m 1600 767 l S
+740.0 767 m 740.0 789 l S
+806.2 767 m 806.2 789 l S
+872.3 767 m 872.3 789 l S
+938.5 767 m 938.5 789 l S
+1004.6 767 m 1004.6 789 l S
+1070.8 767 m 1070.8 789 l S
+1136.9 767 m 1136.9 789 l S
+1203.1 767 m 1203.1 789 l S
+1269.2 767 m 1269.2 789 l S
+1335.4 767 m 1335.4 789 l S
+1401.5 767 m 1401.5 789 l S
+1467.7 767 m 1467.7 789 l S
+1533.8 767 m 1533.8 789 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 773 Td (Cognitive User Journey & Web Research Workflow Study) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 773 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 773 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 773 Td (10/8/26) Tj ET
+BT /F1 8 Tf 680 773 Td (10/12/26) Tj ET
+0.72 0.87 0.91 rg
+1363.74 770.00 47.25 16.00 re f
+0.58 0.70 0.73 RG 0.8 w
+1363.74 770.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1366.74 774.00 Td (85%) Tj ET
+0.98 0.98 0.99 rg
+50 745 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 745 m 1600 745 l S
+740.0 745 m 740.0 767 l S
+806.2 745 m 806.2 767 l S
+872.3 745 m 872.3 767 l S
+938.5 745 m 938.5 767 l S
+1004.6 745 m 1004.6 767 l S
+1070.8 745 m 1070.8 767 l S
+1136.9 745 m 1136.9 767 l S
+1203.1 745 m 1203.1 767 l S
+1269.2 745 m 1269.2 767 l S
+1335.4 745 m 1335.4 767 l S
+1401.5 745 m 1401.5 767 l S
+1467.7 745 m 1467.7 767 l S
+1533.8 745 m 1533.8 767 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 751 Td (Spatial Canvas UI Design Pattern Reference Collection) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 751 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 751 Td (90%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 751 Td (10/10/26) Tj ET
+BT /F1 8 Tf 680 751 Td (10/13/26) Tj ET
+0.72 0.87 0.91 rg
+1382.64 748.00 37.80 16.00 re f
+0.58 0.70 0.73 RG 0.8 w
+1382.64 748.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1385.64 752.00 Td (90%) Tj ET
+0.77 0.85 0.95 rg
+50 723 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 729 Td (Phase 10: Canvas Layout, Scalability & Retrieval Strategy Planning \(Week 10\)) Tj ET
+0.98 0.98 0.99 rg
+50 701 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 701 m 1600 701 l S
+740.0 701 m 740.0 723 l S
+806.2 701 m 806.2 723 l S
+872.3 701 m 872.3 723 l S
+938.5 701 m 938.5 723 l S
+1004.6 701 m 1004.6 723 l S
+1070.8 701 m 1070.8 723 l S
+1136.9 701 m 1136.9 723 l S
+1203.1 701 m 1203.1 723 l S
+1269.2 701 m 1269.2 723 l S
+1335.4 701 m 1335.4 723 l S
+1401.5 701 m 1401.5 723 l S
+1467.7 701 m 1467.7 723 l S
+1533.8 701 m 1533.8 723 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 707 Td (Dynamic 2D Spatial Layout & UMAP Algorithm Research) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 707 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 707 Td (80%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 707 Td (10/14/26) Tj ET
+BT /F1 8 Tf 680 707 Td (10/17/26) Tj ET
+0.77 0.85 0.95 rg
+1420.44 704.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1420.44 704.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1423.44 708.00 Td (80%) Tj ET
+0.98 0.98 0.99 rg
+50 679 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 679 m 1600 679 l S
+740.0 679 m 740.0 701 l S
+806.2 679 m 806.2 701 l S
+872.3 679 m 872.3 701 l S
+938.5 679 m 938.5 701 l S
+1004.6 679 m 1004.6 701 l S
+1070.8 679 m 1070.8 701 l S
+1136.9 679 m 1136.9 701 l S
+1203.1 679 m 1203.1 701 l S
+1269.2 679 m 1269.2 701 l S
+1335.4 679 m 1335.4 701 l S
+1401.5 679 m 1401.5 701 l S
+1467.7 679 m 1467.7 701 l S
+1533.8 679 m 1533.8 701 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 685 Td (Non-Blocking UMAP Projection Web Worker Architecture) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 685 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 685 Td (75%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 685 Td (10/16/26) Tj ET
+BT /F1 8 Tf 680 685 Td (10/19/26) Tj ET
+0.77 0.85 0.95 rg
+1439.34 682.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1439.34 682.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1442.34 686.00 Td (75%) Tj ET
+0.98 0.98 0.99 rg
+50 657 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 657 m 1600 657 l S
+740.0 657 m 740.0 679 l S
+806.2 657 m 806.2 679 l S
+872.3 657 m 872.3 679 l S
+938.5 657 m 938.5 679 l S
+1004.6 657 m 1004.6 679 l S
+1070.8 657 m 1070.8 679 l S
+1136.9 657 m 1136.9 679 l S
+1203.1 657 m 1203.1 679 l S
+1269.2 657 m 1269.2 679 l S
+1335.4 657 m 1335.4 679 l S
+1401.5 657 m 1401.5 679 l S
+1467.7 657 m 1467.7 679 l S
+1533.8 657 m 1533.8 679 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 663 Td (HTML5 Canvas / Konva Viewport Rendering Pipeline \(60 FPS\)) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 663 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 663 Td (70%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 663 Td (10/17/26) Tj ET
+BT /F1 8 Tf 680 663 Td (10/20/26) Tj ET
+0.77 0.85 0.95 rg
+1448.79 660.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1448.79 660.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1451.79 664.00 Td (70%) Tj ET
+0.98 0.98 0.99 rg
+50 635 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 635 m 1600 635 l S
+740.0 635 m 740.0 657 l S
+806.2 635 m 806.2 657 l S
+872.3 635 m 872.3 657 l S
+938.5 635 m 938.5 657 l S
+1004.6 635 m 1004.6 657 l S
+1070.8 635 m 1070.8 657 l S
+1136.9 635 m 1136.9 657 l S
+1203.1 635 m 1203.1 657 l S
+1269.2 635 m 1269.2 657 l S
+1335.4 635 m 1335.4 657 l S
+1401.5 635 m 1401.5 657 l S
+1467.7 635 m 1467.7 657 l S
+1533.8 635 m 1533.8 657 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 641 Td (In-Memory Cosine Similarity & SQ8 Quantization Algorithm) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 641 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 641 Td (80%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 641 Td (10/14/26) Tj ET
+BT /F1 8 Tf 680 641 Td (10/18/26) Tj ET
+0.77 0.85 0.95 rg
+1420.44 638.00 47.25 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1420.44 638.00 47.25 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1423.44 642.00 Td (80%) Tj ET
+0.98 0.98 0.99 rg
+50 613 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 613 m 1600 613 l S
+740.0 613 m 740.0 635 l S
+806.2 613 m 806.2 635 l S
+872.3 613 m 872.3 635 l S
+938.5 613 m 938.5 635 l S
+1004.6 613 m 1004.6 635 l S
+1070.8 613 m 1070.8 635 l S
+1136.9 613 m 1136.9 635 l S
+1203.1 613 m 1203.1 635 l S
+1269.2 613 m 1269.2 635 l S
+1335.4 613 m 1335.4 635 l S
+1401.5 613 m 1401.5 635 l S
+1467.7 613 m 1467.7 635 l S
+1533.8 613 m 1533.8 635 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 619 Td (Data Lifecycle Rules & 7-Day Snapshot Cache Pruning Policy) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 619 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 619 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 619 Td (10/16/26) Tj ET
+BT /F1 8 Tf 680 619 Td (10/19/26) Tj ET
+0.77 0.85 0.95 rg
+1439.34 616.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1439.34 616.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1442.34 620.00 Td (85%) Tj ET
+0.98 0.98 0.99 rg
+50 591 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 591 m 1600 591 l S
+740.0 591 m 740.0 613 l S
+806.2 591 m 806.2 613 l S
+872.3 591 m 872.3 613 l S
+938.5 591 m 938.5 613 l S
+1004.6 591 m 1004.6 613 l S
+1070.8 591 m 1070.8 613 l S
+1136.9 591 m 1136.9 613 l S
+1203.1 591 m 1203.1 613 l S
+1269.2 591 m 1269.2 613 l S
+1335.4 591 m 1335.4 613 l S
+1401.5 591 m 1401.5 613 l S
+1467.7 591 m 1467.7 613 l S
+1533.8 591 m 1533.8 613 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 597 Td (Automated Test Strategy & Edge-Case DOM Fixtures Specification) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 597 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 597 Td (75%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 597 Td (10/17/26) Tj ET
+BT /F1 8 Tf 680 597 Td (10/20/26) Tj ET
+0.77 0.85 0.95 rg
+1448.79 594.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1448.79 594.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1451.79 598.00 Td (75%) Tj ET
+0.98 0.98 0.99 rg
+50 569 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 569 m 1600 569 l S
+740.0 569 m 740.0 591 l S
+806.2 569 m 806.2 591 l S
+872.3 569 m 872.3 591 l S
+938.5 569 m 938.5 591 l S
+1004.6 569 m 1004.6 591 l S
+1070.8 569 m 1070.8 591 l S
+1136.9 569 m 1136.9 591 l S
+1203.1 569 m 1203.1 591 l S
+1269.2 569 m 1269.2 591 l S
+1335.4 569 m 1335.4 591 l S
+1401.5 569 m 1401.5 591 l S
+1467.7 569 m 1467.7 591 l S
+1533.8 569 m 1533.8 591 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 575 Td (Non-Technical Usability Analysis & Tab Capture Friction) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 575 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 575 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 575 Td (10/14/26) Tj ET
+BT /F1 8 Tf 680 575 Td (10/17/26) Tj ET
+0.77 0.85 0.95 rg
+1420.44 572.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1420.44 572.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1423.44 576.00 Td (85%) Tj ET
+0.98 0.98 0.99 rg
+50 547 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 547 m 1600 547 l S
+740.0 547 m 740.0 569 l S
+806.2 547 m 806.2 569 l S
+872.3 547 m 872.3 569 l S
+938.5 547 m 938.5 569 l S
+1004.6 547 m 1004.6 569 l S
+1070.8 547 m 1070.8 569 l S
+1136.9 547 m 1136.9 569 l S
+1203.1 547 m 1203.1 569 l S
+1269.2 547 m 1269.2 569 l S
+1335.4 547 m 1335.4 569 l S
+1401.5 547 m 1401.5 569 l S
+1467.7 547 m 1467.7 569 l S
+1533.8 547 m 1533.8 569 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 553 Td (Card Density & Floating Toolbar Usability Review) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 553 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 553 Td (80%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 553 Td (10/16/26) Tj ET
+BT /F1 8 Tf 680 553 Td (10/19/26) Tj ET
+0.77 0.85 0.95 rg
+1439.34 550.00 37.80 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1439.34 550.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1442.34 554.00 Td (80%) Tj ET
+0.98 0.98 0.99 rg
+50 525 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 525 m 1600 525 l S
+740.0 525 m 740.0 547 l S
+806.2 525 m 806.2 547 l S
+872.3 525 m 872.3 547 l S
+938.5 525 m 938.5 547 l S
+1004.6 525 m 1004.6 547 l S
+1070.8 525 m 1070.8 547 l S
+1136.9 525 m 1136.9 547 l S
+1203.1 525 m 1203.1 547 l S
+1269.2 525 m 1269.2 547 l S
+1335.4 525 m 1335.4 547 l S
+1401.5 525 m 1401.5 547 l S
+1467.7 525 m 1467.7 547 l S
+1533.8 525 m 1533.8 547 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 531 Td (Sprint Task Checklists & Journal Log Synchronization) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 531 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 531 Td (90%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 531 Td (10/18/26) Tj ET
+BT /F1 8 Tf 680 531 Td (10/20/26) Tj ET
+0.77 0.85 0.95 rg
+1458.24 528.00 28.35 16.00 re f
+0.62 0.68 0.76 RG 0.8 w
+1458.24 528.00 28.35 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1461.24 532.00 Td (90%) Tj ET
+0.84 0.77 0.91 rg
+50 503 1550 22 re f
+0.1 0.1 0.15 rg
+BT /F2 10 Tf 60 509 Td (Phase 11: Class & Sequence Modeling, OOP Implementation, Sequence Flow & UX Redesign \(Week 11\)) Tj ET
+0.98 0.98 0.99 rg
+50 481 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 481 m 1600 481 l S
+740.0 481 m 740.0 503 l S
+806.2 481 m 806.2 503 l S
+872.3 481 m 872.3 503 l S
+938.5 481 m 938.5 503 l S
+1004.6 481 m 1004.6 503 l S
+1070.8 481 m 1070.8 503 l S
+1136.9 481 m 1136.9 503 l S
+1203.1 481 m 1203.1 503 l S
+1269.2 481 m 1269.2 503 l S
+1335.4 481 m 1335.4 503 l S
+1401.5 481 m 1401.5 503 l S
+1467.7 481 m 1467.7 503 l S
+1533.8 481 m 1533.8 503 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 487 Td (System Class Diagram Design \(Core Worker & Controller Classes\)) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 487 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 487 Td (90%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 487 Td (10/21/26) Tj ET
+BT /F1 8 Tf 680 487 Td (10/24/26) Tj ET
+0.84 0.77 0.91 rg
+1486.59 484.00 37.80 16.00 re f
+0.67 0.62 0.73 RG 0.8 w
+1486.59 484.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1489.59 488.00 Td (90%) Tj ET
+0.98 0.98 0.99 rg
+50 459 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 459 m 1600 459 l S
+740.0 459 m 740.0 481 l S
+806.2 459 m 806.2 481 l S
+872.3 459 m 872.3 481 l S
+938.5 459 m 938.5 481 l S
+1004.6 459 m 1004.6 481 l S
+1070.8 459 m 1070.8 481 l S
+1136.9 459 m 1136.9 481 l S
+1203.1 459 m 1203.1 481 l S
+1269.2 459 m 1269.2 481 l S
+1335.4 459 m 1335.4 481 l S
+1401.5 459 m 1401.5 481 l S
+1467.7 459 m 1467.7 481 l S
+1533.8 459 m 1533.8 481 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 465 Td (System Sequence Diagram Modeling \(End-to-End Pipeline\)) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 465 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 465 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 465 Td (10/22/26) Tj ET
+BT /F1 8 Tf 680 465 Td (10/25/26) Tj ET
+0.84 0.77 0.91 rg
+1496.04 462.00 37.80 16.00 re f
+0.67 0.62 0.73 RG 0.8 w
+1496.04 462.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1499.04 466.00 Td (85%) Tj ET
+0.98 0.98 0.99 rg
+50 437 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 437 m 1600 437 l S
+740.0 437 m 740.0 459 l S
+806.2 437 m 806.2 459 l S
+872.3 437 m 872.3 459 l S
+938.5 437 m 938.5 459 l S
+1004.6 437 m 1004.6 459 l S
+1070.8 437 m 1070.8 459 l S
+1136.9 437 m 1136.9 459 l S
+1203.1 437 m 1203.1 459 l S
+1269.2 437 m 1269.2 459 l S
+1335.4 437 m 1335.4 459 l S
+1401.5 437 m 1401.5 459 l S
+1467.7 437 m 1467.7 459 l S
+1533.8 437 m 1533.8 459 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 443 Td (OOP Class Architecture Implementation \(EmbeddingClientManager, WorkerMessageController\)) Tj ET
+0.1 0.3 0.6 rg
+BT /F2 8.5 Tf 415 443 Td (Rahul Dadwal) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 443 Td (80%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 443 Td (10/24/26) Tj ET
+BT /F1 8 Tf 680 443 Td (10/27/26) Tj ET
+0.84 0.77 0.91 rg
+1514.95 440.00 37.80 16.00 re f
+0.67 0.62 0.73 RG 0.8 w
+1514.95 440.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1517.95 444.00 Td (80%) Tj ET
+0.98 0.98 0.99 rg
+50 415 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 415 m 1600 415 l S
+740.0 415 m 740.0 437 l S
+806.2 415 m 806.2 437 l S
+872.3 415 m 872.3 437 l S
+938.5 415 m 938.5 437 l S
+1004.6 415 m 1004.6 437 l S
+1070.8 415 m 1070.8 437 l S
+1136.9 415 m 1136.9 437 l S
+1203.1 415 m 1203.1 437 l S
+1269.2 415 m 1269.2 437 l S
+1335.4 415 m 1335.4 437 l S
+1401.5 415 m 1401.5 437 l S
+1467.7 415 m 1467.7 437 l S
+1533.8 415 m 1533.8 437 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 421 Td (Storage Entity Class Diagram Design \(DocumentRepository, StorageAdapter\)) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 421 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 421 Td (90%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 421 Td (10/21/26) Tj ET
+BT /F1 8 Tf 680 421 Td (10/24/26) Tj ET
+0.84 0.77 0.91 rg
+1486.59 418.00 37.80 16.00 re f
+0.67 0.62 0.73 RG 0.8 w
+1486.59 418.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1489.59 422.00 Td (90%) Tj ET
+0.98 0.98 0.99 rg
+50 393 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 393 m 1600 393 l S
+740.0 393 m 740.0 415 l S
+806.2 393 m 806.2 415 l S
+872.3 393 m 872.3 415 l S
+938.5 393 m 938.5 415 l S
+1004.6 393 m 1004.6 415 l S
+1070.8 393 m 1070.8 415 l S
+1136.9 393 m 1136.9 415 l S
+1203.1 393 m 1203.1 415 l S
+1269.2 393 m 1269.2 415 l S
+1335.4 393 m 1335.4 415 l S
+1401.5 393 m 1401.5 415 l S
+1467.7 393 m 1467.7 415 l S
+1533.8 393 m 1533.8 415 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 399 Td (Sequence Diagram Event Orchestration & Runtime Message Flows) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 399 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 399 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 399 Td (10/22/26) Tj ET
+BT /F1 8 Tf 680 399 Td (10/25/26) Tj ET
+0.84 0.77 0.91 rg
+1496.04 396.00 37.80 16.00 re f
+0.67 0.62 0.73 RG 0.8 w
+1496.04 396.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1499.04 400.00 Td (85%) Tj ET
+0.98 0.98 0.99 rg
+50 371 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 371 m 1600 371 l S
+740.0 371 m 740.0 393 l S
+806.2 371 m 806.2 393 l S
+872.3 371 m 872.3 393 l S
+938.5 371 m 938.5 393 l S
+1004.6 371 m 1004.6 393 l S
+1070.8 371 m 1070.8 393 l S
+1136.9 371 m 1136.9 393 l S
+1203.1 371 m 1203.1 393 l S
+1269.2 371 m 1269.2 393 l S
+1335.4 371 m 1335.4 393 l S
+1401.5 371 m 1401.5 393 l S
+1467.7 371 m 1467.7 393 l S
+1533.8 371 m 1533.8 393 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 377 Td (Asynchronous Sequence Implementation \(Promise Correlation & Dispatch\)) Tj ET
+0.4 0.15 0.55 rg
+BT /F2 8.5 Tf 415 377 Td (Jyotsna Sachdeva) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 377 Td (75%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 377 Td (10/24/26) Tj ET
+BT /F1 8 Tf 680 377 Td (10/27/26) Tj ET
+0.84 0.77 0.91 rg
+1514.95 374.00 37.80 16.00 re f
+0.67 0.62 0.73 RG 0.8 w
+1514.95 374.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1517.95 378.00 Td (75%) Tj ET
+0.98 0.98 0.99 rg
+50 349 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 349 m 1600 349 l S
+740.0 349 m 740.0 371 l S
+806.2 349 m 806.2 371 l S
+872.3 349 m 872.3 371 l S
+938.5 349 m 938.5 371 l S
+1004.6 349 m 1004.6 371 l S
+1070.8 349 m 1070.8 371 l S
+1136.9 349 m 1136.9 371 l S
+1203.1 349 m 1203.1 371 l S
+1269.2 349 m 1269.2 371 l S
+1335.4 349 m 1335.4 371 l S
+1401.5 349 m 1401.5 371 l S
+1467.7 349 m 1467.7 371 l S
+1533.8 349 m 1533.8 371 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 355 Td (2D Research Canvas Wireframes & Ideation Redesign) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 355 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 355 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 355 Td (10/21/26) Tj ET
+BT /F1 8 Tf 680 355 Td (10/24/26) Tj ET
+0.84 0.77 0.91 rg
+1486.59 352.00 37.80 16.00 re f
+0.67 0.62 0.73 RG 0.8 w
+1486.59 352.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1489.59 356.00 Td (85%) Tj ET
+0.98 0.98 0.99 rg
+50 327 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 327 m 1600 327 l S
+740.0 327 m 740.0 349 l S
+806.2 327 m 806.2 349 l S
+872.3 327 m 872.3 349 l S
+938.5 327 m 938.5 349 l S
+1004.6 327 m 1004.6 349 l S
+1070.8 327 m 1070.8 349 l S
+1136.9 327 m 1136.9 349 l S
+1203.1 327 m 1203.1 349 l S
+1269.2 327 m 1269.2 349 l S
+1335.4 327 m 1335.4 349 l S
+1401.5 327 m 1401.5 349 l S
+1467.7 327 m 1467.7 349 l S
+1533.8 327 m 1533.8 349 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 333 Td (Spatial Minimap & Floating Navigation Dock Mockups) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 333 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 333 Td (80%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 333 Td (10/23/26) Tj ET
+BT /F1 8 Tf 680 333 Td (10/26/26) Tj ET
+0.84 0.77 0.91 rg
+1505.49 330.00 37.80 16.00 re f
+0.67 0.62 0.73 RG 0.8 w
+1505.49 330.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1508.49 334.00 Td (80%) Tj ET
+0.98 0.98 0.99 rg
+50 305 1550 22 re f
+0.9 0.92 0.95 RG 0.5 w
+50 305 m 1600 305 l S
+740.0 305 m 740.0 327 l S
+806.2 305 m 806.2 327 l S
+872.3 305 m 872.3 327 l S
+938.5 305 m 938.5 327 l S
+1004.6 305 m 1004.6 327 l S
+1070.8 305 m 1070.8 327 l S
+1136.9 305 m 1136.9 327 l S
+1203.1 305 m 1203.1 327 l S
+1269.2 305 m 1269.2 327 l S
+1335.4 305 m 1335.4 327 l S
+1401.5 305 m 1401.5 327 l S
+1467.7 305 m 1467.7 327 l S
+1533.8 305 m 1533.8 327 l S
+0.15 0.15 0.2 rg
+BT /F1 9 Tf 65 311 Td (Contextual Search Modal Layout & Theme Accent Specifications) Tj ET
+0.6 0.25 0.1 rg
+BT /F2 8.5 Tf 415 311 Td (Bisman Singh Rai) Tj ET
+0.2 0.25 0.3 rg
+BT /F2 8.5 Tf 550 311 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 8 Tf 615 311 Td (10/24/26) Tj ET
+BT /F1 8 Tf 680 311 Td (10/27/26) Tj ET
+0.84 0.77 0.91 rg
+1514.95 308.00 37.80 16.00 re f
+0.67 0.62 0.73 RG 0.8 w
+1514.95 308.00 37.80 16.00 re S
+0.15 0.2 0.25 rg
+BT /F2 7 Tf 1517.95 312.00 Td (85%) Tj ET
+0.4 0.45 0.5 rg
+BT /F1 9 Tf 50 40 Td (Meridian Spatial Cartographer  |  Generated for TIET UCS503P Project Review  |  Weeks 1 to 11 Synchronized) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000417 00000 n 
+0000000562 00000 n 
+0000000708 00000 n 
+0000029521 00000 n 
+0000049133 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+79988
+%%EOF

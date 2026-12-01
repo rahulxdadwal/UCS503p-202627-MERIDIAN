@@ -17,14 +17,18 @@ nav:
   - Progress: pages/progress.md
   - Weekly Journal: pages/weekly-journal.md
   - Documentation: pages/documentation.md
+  - Summary: pages/summary.md
+  - Journals:
+      - Rahul Dadwal: journals/Rahul_1024160014.md
+      - Jyotsna Sachdeva: journals/Jyotsna_1024160133.md
+      - Bisman Singh Rai: journals/Bisman_1024160130.md
 
 plugins:
   - search
   - section-index
   - git-revision-date-localized:
       fallback_to_build_date: true
-  - git-authors:
-      fallback: true
+  - git-authors
 
 theme:
   name: material

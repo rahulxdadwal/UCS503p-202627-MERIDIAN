@@ -60,7 +60,7 @@ code/extension/
 - **Central TypeScript Data Contracts:** [`code/extension/src/shared/contracts.ts`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/code/extension/src/shared/contracts.ts)
 - **Model Integrity Lockfile:** [`code/extension/assets.lock.json`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/code/extension/assets.lock.json)
 - **Test Case Matrix (XLSX):** [`Test_Case.xlsx`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/Test_Case.xlsx)
-- **Final Capstone LaTeX Report:** [`project-report-final/main.tex`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/project-report-final/main.tex)
+- **Final Capstone LaTeX Report:** [`project-report-final/main.tex`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/project-report-final/main.tex) and [`main.pdf`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/project-report-final/main.pdf)
 
 ---
 
@@ -78,9 +78,9 @@ Weekly progress logs recording individual and team contributions across all deve
 
 | Deliverable | Repository Location | Current Status |
 |---|---|:---:|
-| **Final Capstone Academic Report** | [`project-report-final/main.tex`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/project-report-final/main.tex) | :white_check_mark: **Completed (`tietreport.cls`)** |
-| **Test Case Verification Matrix** | [`Test_Case.xlsx`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/Test_Case.xlsx) & [`docs/Test_Case.pdf`](../Test_Case.pdf) | :white_check_mark: **33 Verified Test Cases** |
-| **Gantt Project Schedule** | [`docs/GANTT-Chart/`](../GANTT-Chart/GANTT-Chart.html) (`.pdf`, `.xlsx`, `.html`, `.csv`) | :white_check_mark: **Maintained (Weeks 1–11)** |
+| **Final Capstone Academic Report** | [`project-report-final/main.tex`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/project-report-final/main.tex) and [`main.pdf`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/project-report-final/main.pdf) | :white_check_mark: **Completed (`tietreport.cls`)** |
+| **Test Case Verification Matrix** | [`Test_Case.xlsx`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/Test_Case.xlsx) & [`docs/Test_Cases.pdf`](../Test_Cases.pdf) | :white_check_mark: **29 Verified Test Cases** |
+| **Gantt Project Schedule** | [`docs/GANTT-Chart/GANTT-Chart.pdf`](../GANTT-Chart/GANTT-Chart.pdf) (`.pdf`, `.xlsx`) | :white_check_mark: **Maintained (Weeks 1–11)** |
 | **Prototype Stage Report** | `project-report-prototype-stage/` | :white_check_mark: **Completed** |
 | **Project Presentation Slide Deck** | `docs/ppt/presentation.pptx` | :white_check_mark: **Available** |
 

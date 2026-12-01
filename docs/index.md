@@ -62,7 +62,7 @@ The complete system provides an end-to-end, local-first spatial research workspa
 | **Workspace Portability** | JSON bundle & standalone offline HTML archive | :white_check_mark: **Implemented & Verified** |
 
 !!! success "Full Capstone Milestone Completion"
-    All 7 milestones have been implemented in `code/extension/`, validated with **10/10 automated Playwright tests passing**, mapped to **33 verified test cases** in `Test_Case.xlsx`, and documented in the final capstone report (`project-report-final/main.tex`).
+    All 7 milestones have been implemented in `code/extension/`, validated with **10/10 automated Playwright tests passing**, mapped to **29 verified test cases** in `Test_Case.xlsx`, and documented in the final capstone report (`project-report-final/main.tex`).
 
 ---
 
@@ -106,6 +106,6 @@ The complete Meridian system provides:
 ## 🎓 Academic Deliverables & Verification
 
 - **Final Capstone Report:** [`project-report-final/main.tex`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/project-report-final/main.tex) under `tietreport.cls`.
-- **Verified Test Cases:** 33 test cases (`MER-FND-001` through `MER-BNK-001`) in [`Test_Case.xlsx`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/Test_Case.xlsx) and [`docs/Test_Case.pdf`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/docs/Test_Case.pdf).
+- **Verified Test Cases:** 29 test cases (`MER-FND-001` through `MER-EXP-002`) in [`Test_Case.xlsx`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/Test_Case.xlsx) and [`docs/Test_Cases.pdf`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/docs/Test_Cases.pdf).
 - **Engineering Architecture & Handoff:** [`code/extension/HANDOFF.md`](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/code/extension/HANDOFF.md).
     The capabilities listed above represent the target system deliverables across upcoming milestones. Currently, only the foundation features specified in the status table have been implemented and verified.

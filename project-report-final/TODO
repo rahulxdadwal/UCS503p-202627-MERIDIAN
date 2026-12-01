@@ -7,7 +7,7 @@
 - [x] Milestone 4: Deep Research Chunking & Multi-Source Ingestion (PDF byte parser with 1-based page numbers, 256w/50o sliding chunker, slide-over Passage Inspector).
 - [x] Milestone 5: 2D Spatial Knowledge Canvas (HTML5 Canvas 60 FPS viewport with culling, non-blocking UMAP layout worker, spring-force collision physics, pin locks).
 - [x] Milestone 6: Product Completion & Portability (Versioned JSON workspace export/import, standalone offline single-file HTML archive export, 7-day LRU snapshot cache purge).
-- [x] Milestone 7: Performance Verification & Academic Report (Automated Playwright test harness, 33 verified test cases in Test_Case.xlsx, complete final academic report in main.tex).
+- [x] Milestone 7: Performance Verification & Academic Report (Automated Playwright test harness, 29 verified test cases in Test_Case.xlsx, complete final academic report in main.tex).
 
 ## 2. Academic Report Structure (main.tex)
 - [x] Executive Summary & Abstract
@@ -20,6 +20,6 @@
 - [x] Bibliography (references.bib)
 
 ## 3. Verification Artifacts
-- [x] Test_Case.xlsx: 33 verified test cases (MER-FND-001 through MER-BNK-001).
+- [x] Test_Case.xlsx: 29 verified test cases (MER-FND-001 through MER-EXP-002).
 - [x] Playwright Test Suite: 9 automated tests passing in ~5.6s (100% pass rate).
 - [x] Handoff Documentation: Comprehensive architecture log in code/extension/HANDOFF.md.

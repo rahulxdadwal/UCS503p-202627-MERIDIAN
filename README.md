@@ -125,7 +125,7 @@ All seven milestones have been rigorously benchmarked using automated integratio
 | **Canvas Render Performance** | $\ge 60\text{ FPS}$ | **60 FPS** (with Viewport Culling) | :white_check_mark: **PASSED** |
 | **Network Autonomy** | 0 External Requests | **0 Outgoing HTTP/WS Calls** (Blackholed) | :white_check_mark: **PASSED** |
 | **Automated Test Coverage** | 100% Pass Rate | **10 / 10 Playwright Suites Passing** | :white_check_mark: **PASSED** |
-| **Test Matrix Verification** | 33 Test Cases | **33 / 33 Verified** ([`Test_Case.xlsx`](Test_Case.xlsx)) | :white_check_mark: **PASSED** |
+| **Test Matrix Verification** | 29 Test Cases | **29 / 29 Verified** ([`Test_Case.xlsx`](Test_Case.xlsx)) | :white_check_mark: **PASSED** |
 
 ---
 
@@ -139,7 +139,7 @@ All seven milestones have been rigorously benchmarked using automated integratio
 | **M4: Deep Research & PDF** | 256w/50o sliding token chunker, on-device PDF byte parser, slide-over Passage Inspector. | `src/extraction/chunker.ts`, `src/extraction/pdf.ts`, `src/ui/PassageInspector.tsx` | :white_check_mark: **PASSED** |
 | **M5: 2D Spatial Canvas** | 60 FPS HTML5 Canvas, UMAP layout worker, spring-force collision physics, card pinning. | `src/ui/SpatialCanvas.tsx`, `src/layout/umap.ts`, `src/workers/layout.worker.ts` | :white_check_mark: **PASSED** |
 | **M6: Export & Lifecycle** | Versioned JSON workspace bundle, standalone offline single-file HTML archive, 7-day LRU purge. | `src/export/workspace.ts`, `src/storage/opfs.ts` | :white_check_mark: **PASSED** |
-| **M7: Capstone Deliverables** | 10 Playwright test suites, 33 verified test cases in Test_Case.xlsx, complete final LaTeX report. | `project-report-final/main.tex`, `Test_Case.xlsx`, `code/extension/HANDOFF.md` | :white_check_mark: **PASSED** |
+| **M7: Capstone Deliverables** | 10 Playwright test suites, 29 verified test cases in Test_Case.xlsx, complete final LaTeX report. | `project-report-final/main.tex`, `Test_Case.xlsx`, `code/extension/HANDOFF.md` | :white_check_mark: **PASSED** |
 
 ---
 
@@ -229,7 +229,7 @@ UCS503p-202627-MERIDIAN/
 ├── project-report-prototype-stage/ Mid-term prototype evaluation report
 ├── project-report-final/           Final academic capstone report (main.tex, references.bib)
 ├── Test_Case_Template.xlsx         Official institutional test case template
-├── Test_Case.xlsx                  Synchronized matrix with 33 verified test cases
+├── Test_Case.xlsx                  Synchronized matrix with 29 verified test cases
 ├── mkdocs.yml                      MkDocs Material documentation configuration
 └── README.md                       Professional project overview and architecture manual
 ```
@@ -255,7 +255,7 @@ Developed for **UCS503P: Software Engineering Project** at **Thapar Institute of
 ## 📄 Academic Deliverables
 
 * **Final Capstone Report:** Formatted under the official `tietreport.cls` class in [`project-report-final/main.tex`](project-report-final/main.tex) with complete literature review, mathematical formulations, architecture diagrams, and empirical benchmark evaluations.
-* **Verified Test Case Matrix:** 33 complete test cases (`MER-FND-001` through `MER-BNK-001`) in [`Test_Case.xlsx`](Test_Case.xlsx) and [`docs/Test_Case.pdf`](docs/Test_Case.pdf).
+* **Verified Test Case Matrix:** 29 complete test cases (`MER-FND-001` through `MER-EXP-002`) in [`Test_Case.xlsx`](Test_Case.xlsx) and [`docs/Test_Case.pdf`](docs/Test_Cases.pdf).
 * **Live Project Documentation:** Deployed via GitHub Pages at **[https://rahulxdadwal.github.io/UCS503p-202627-MERIDIAN/](https://rahulxdadwal.github.io/UCS503p-202627-MERIDIAN/)**.
 
 ---

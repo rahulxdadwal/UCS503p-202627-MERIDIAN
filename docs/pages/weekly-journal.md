@@ -416,7 +416,7 @@ Entries are synthesized directly from the authentic team journals maintained in 
       - Formatted step-by-step execution procedures, input test data payloads, expected outcomes, and actual test results.
       - Logged execution dates (2026-11-04), priority ratings (High, Medium, Low), Pass/Fail statuses, and source code evidence citations.
     - Structured document layout, typography, and page margins to ensure compliance with academic presentation and project submission standards.
-    - Finalized and published the formal PDF document [`docs/Test_Case.pdf`](../Test_Case.pdf).
+    - Finalized and published the formal PDF document [`docs/Test_Case.pdf`](../Test_Cases.pdf).
 
     #### 🎯 Outcomes & Milestones
     - All 15 Foundation test cases verified with 100% Pass status across engine, security, topology, and isolation dimensions.

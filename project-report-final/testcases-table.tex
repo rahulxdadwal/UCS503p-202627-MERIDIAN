@@ -1,0 +1,29 @@
+\texttt{MER-FND-001} & Extension Lifecycle & Launch extension diagnostic workspace via Chromium toolbar action & Positive & Pass \\
+\texttt{MER-FND-002} & Diagnostic UI & Disable embedding trigger button for empty or whitespace-only textarea input & Negative & Pass \\
+\texttt{MER-FND-003} & Diagnostic UI & Enforce upper input boundary at \texttt{MAX\_INPUT\_\allowbreak CHARACTERS} (12,000 characters) & Boundary & Pass \\
+\texttt{MER-FND-004} & Embedding Engine & Generate normalized 384-dimensional dense semantic vector from valid text input & Positive & Pass \\
+\texttt{MER-FND-005} & Embedding Engine & Verify warm-model inference performance acceleration on repeated calls & Positive & Pass \\
+\texttt{MER-FND-006} & Vector Space Topology & Verify semantic discrimination: related texts yield higher cosine similarity than unrelated texts & Positive & Pass \\
+\texttt{MER-FND-007} & Vector Space Topology & Verify mathematical identity boundary: identical inputs produce unit cosine similarity (1.000000) & Boundary & Pass \\
+\texttt{MER-FND-008} & Network Isolation & Guarantee zero external network requests during local embedding, and block external navigation in the offline profile & Negative & Pass \\
+\texttt{MER-FND-010} & Worker Security & Intercept and reject unauthorized external fetch calls from inside Web Worker & Negative & Pass \\
+\texttt{MER-FND-011} & Asset Integrity & Detect tampered model binary via SHA-256 hash check and prevent corrupted execution & Negative & Pass \\
+\texttt{MER-FND-012} & Content Security Policy & Enforce strict MV3 CSP preventing inline script evaluation and unauthorized remote scripts & Negative & Pass \\
+\texttt{MER-FND-013} & Worker Concurrency & Serialize rapid sequential inference requests via worker promise queue & Boundary & Pass \\
+\texttt{MER-FND-014} & Worker Lifecycle & Terminate Web Worker cleanly and reject pending requests on client disposal & Positive & Pass \\
+\texttt{MER-EXT-001} & Extraction Engine & Extract readable webpage DOM content preserving headings, paragraphs, code, and tables & Positive & Pass \\
+\texttt{MER-EXT-002} & Extraction Engine & Parse hierarchical Markdown notes and extract AST blocks and code language tags & Positive & Pass \\
+\texttt{MER-EXT-003} & Extraction Engine & Segment long documents into 256-word overlapping chunks (50-word overlap) for Deep Focus Mode & Positive & Pass \\
+\texttt{MER-STO-001} & Storage Engine & Initialize IndexedDB (meridian-db v1) and execute atomic CRUD operations across stores & Positive & Pass \\
+\texttt{MER-STO-002} & Storage Engine & Perform SQ8 scalar quantization reducing Float32 embeddings memory footprint by \textgreater{}70\% & Positive & Pass \\
+\texttt{MER-STO-003} & Storage Engine & Verify SQ8 quantization mathematical fidelity (\textless{}0.005 cosine similarity error bound) & Boundary & Pass \\
+\texttt{MER-STO-004} & Storage Engine & Detect duplicate URL during ingestion and trigger update workflow without node duplication & Positive & Pass \\
+\texttt{MER-STO-005} & Storage Engine & Store snapshots in OPFS (IndexedDB fallback) and run the 7-day LRU purge while protecting pinned items & Positive & Pass \\
+\texttt{MER-SRH-001} & Vector Search & Execute real-time in-memory cosine similarity search across multi-item vector collection & Positive & Pass \\
+\texttt{MER-SRH-002} & Vector Search & Guarantee sub-20 ms Search Retrieval Latency (SRL) with zero network requests, in the offline benchmark profile & Performance & Pass \\
+\texttt{MER-CAN-001} & Spatial Canvas & Manage 2D spatial canvas items with coordinate persistence and pin/unpin toggles & Positive & Pass \\
+\texttt{MER-PDF-001} & Extraction Engine & Extract research paper PDF text streams with 1-based page number references & Positive & Pass \\
+\texttt{MER-UMP-001} & Layout Engine & Project 384D semantic embeddings to 2D coordinates with spring-force collision relaxation & Positive & Pass \\
+\texttt{MER-CAN-002} & Spatial Canvas & Render infinite 2D spatial canvas with viewport culling maintaining 60 FPS animation loop & Performance & Pass \\
+\texttt{MER-EXP-001} & Export Engine & Export and restore complete workspace bundle JSON with full coordinate and vector fidelity & Positive & Pass \\
+\texttt{MER-EXP-002} & Export Engine & Generate self-contained standalone offline HTML archive with zero external dependencies & Positive & Pass \\

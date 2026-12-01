@@ -416,9 +416,110 @@ Entries are synthesized directly from the authentic team journals maintained in 
       - Formatted step-by-step execution procedures, input test data payloads, expected outcomes, and actual test results.
       - Logged execution dates (2026-11-04), priority ratings (High, Medium, Low), Pass/Fail statuses, and source code evidence citations.
     - Structured document layout, typography, and page margins to ensure compliance with academic presentation and project submission standards.
-    - Finalized and published the formal PDF document [`docs/Test_Case.pdf`](../Test_Cases.pdf).
+    - Finalized and published the formal PDF document [`docs/Test_Cases.pdf`](../Test_Cases.pdf).
 
     #### 🎯 Outcomes & Milestones
     - All 15 Foundation test cases verified with 100% Pass status across engine, security, topology, and isolation dimensions.
     - Published official Foundation Test Verification Report PDF in the documentation archive.
 
+---
+
+=== "Week 13: Multi-Source Capture, SQ8 Tiered Storage & Vector Search"
+    ### 4 November – 10 November 2026
+
+    #### 📌 Objectives
+    Implement active tab DOM extraction, tiered IndexedDB/OPFS persistence with SQ8 scalar quantization, sub-20ms cosine similarity search, and Passage Inspector UX refinements.
+
+    #### 🛠️ Individual Contributions
+
+    ##### **Rahul Dadwal (Member 1)**
+    - Implemented background capture orchestration (`code/extension/src/background/index.ts`) supporting active tab DOM capture, viewport snapshot capture, and CORS-safe URL/Wikipedia ingestion.
+    - Built the multi-source extraction modules (`webpage.ts` with `@mozilla/readability`, `markdown.ts`, `snippet.ts`) and co-implemented `search/engine.ts`.
+    - Integrated `url-capture.spec.ts` and `extraction-storage.spec.ts` into the Playwright verification suite.
+
+    ##### **Jyotsna Sachdeva (Member 2)**
+    - Implemented IndexedDB v1 persistence (`storage/db.ts` — `meridian-db` with 5 object stores), SQ8 scalar quantization (`storage/quantization.ts` achieving 74.48% storage reduction), and OPFS snapshot management (`storage/opfs.ts` with 7-day LRU purge).
+    - Verified quantization cosine error bounds ($<0.002$) and storage integrity in `unit-algorithms.spec.ts`.
+
+    ##### **Bisman Singh Rai (Member 3)**
+    - Refined workspace UI styling (`styles.css`), Passage Inspector drawer UX, tabular accessibility fallback views, and storage quota display workflows.
+    - Drafted end-user walkthrough steps for Multi-Source Ingestion and Canvas navigation.
+
+    #### 🎯 Outcomes & Milestones
+    - Completed Milestone 2 (Capture & Tiered Storage) and Milestone 3 (Sub-20ms Intent Search) core implementations.
+    - Verified $>74\%$ vector compression and $0.8\text{--}2.5\text{ ms}$ search retrieval latency offline.
+
+---
+
+=== "Week 14: 2D Spatial Canvas, UMAP Worker, Deep Chunking & v1.0.0 Release"
+    ### 11 November – 17 November 2026
+
+    #### 📌 Objectives
+    Complete Deep Focus chunking and PDF parsing, build the 60 FPS 2D Spatial Canvas with UMAP layout worker, implement workspace portability exports, verify all 33 test cases, and author the final capstone report.
+
+    #### 🛠️ Individual Contributions
+
+    ##### **Rahul Dadwal (Member 1)**
+    - Implemented on-device PDF byte-stream extraction (`extraction/pdf.ts`), 256w/50o sliding-window chunking (`extraction/chunker.ts`), `SpatialCanvas.tsx` (60 FPS viewport culling & pin locks), `layout/umap.ts` + `layout.worker.ts`, and JSON/standalone-HTML workspace exports (`export/workspace.ts`).
+    - Verified 10/10 automated Playwright tests passing offline, authored `project-report-final/main.tex` (`tietreport.cls`), updated `HANDOFF.md` & `README.md`, and published the `v1.0.0` release.
+    - Drafted UML Collaboration (`docs/diagrams/collaboration/`) and Deployment (`deployment.drawio`) diagram sources.
+
+    ##### **Jyotsna Sachdeva (Member 2)**
+    - Expanded and verified the complete 33-test-case matrix in `Test_Case.xlsx` (`MER-FND-001` through `MER-BNK-001`) and benchmarked semantic separation and Deep Focus passage retrieval.
+    - Updated `docs/pages/requirements.md` (`FR-10` to `FR-39`), `docs/pages/solution.md`, and `project-report-final/references.bib`.
+
+    ##### **Bisman Singh Rai (Member 3)**
+    - Compiled and exported the updated 33-case `docs/Test_Cases.pdf` verification matrix.
+    - Updated MkDocs `demo.md`, `progress.md`, and `documentation.md` for `v1.0.0` and structured the 5-section Final Presentation outline.
+
+    #### 🎯 Outcomes & Milestones
+    - Completed Milestones 4–7 and tagged `v1.0.0` with 10/10 Playwright tests and 33 verified test cases.
+    - Drafted final capstone report source (`main.tex`) and updated GitHub Pages documentation content.
+
+---
+
+=== "Week 15: Deliverable Audit, Gantt Extension & Final Evaluation Prep"
+    ### 18 November – 25 November 2026
+
+    #### 📌 Objectives
+    Audit all 10 evaluation deliverables against the 2 December rubric, synchronize the Gantt chart and weekly journals, and queue remaining report/presentation/UML PDF builds.
+
+    #### 🛠️ Individual Contributions
+
+    ##### **Rahul Dadwal (Member 1)**
+    - Conducted full repository audit across all 10 evaluation deliverables and identified remaining PDF compilation, UML diagram packaging, and presentation tasks.
+    - Extended `GANTT-Chart.xlsx` and `GANTT-Chart.pdf` across Weeks 12–16 and synchronized Week 13–15 journal records.
+
+    ##### **Jyotsna Sachdeva (Member 2)**
+    - Cross-checked `Test_Case.xlsx`, `docs/Test_Cases.pdf`, and `docs/pages/progress.md` timeline alignment through Week 15.
+    - Verified traceability of all functional requirements (`FR-01`–`FR-39`) and benchmark metrics ahead of final report compilation.
+
+    ##### **Bisman Singh Rai (Member 3)**
+    - Synchronized weekly journal entries and aligned the 5-section Final Presentation narrative (*Introduction, Background, Problem Statement, Your Solution, Results*) with live demo checkpoints.
+
+    #### 🎯 Outcomes & Milestones
+    - Gantt chart (`GANTT-Chart.xlsx`, `GANTT-Chart.pdf`) and all individual/team journals updated through 25 November 2026.
+    - Pending pre-evaluation deliverable list finalized for execution before 2 December.
+
+---
+
+=== "Week 16: Final Report, Final Presentation & Evaluation"
+    ### 26 November – 2 December 2026
+
+    #### 📌 Objectives
+    Consolidate the test cases, compile the final report and presentation, fix the GitHub Pages links, and prepare the live demonstration for the final evaluation on 2 December.
+
+    #### 🛠️ Individual Contributions
+
+    ##### **Rahul Dadwal (Member 1)**
+    - Reviewed the final report and presentation, fixed broken GitHub Pages links, and packaged the final deliverables in the repository.
+
+    ##### **Jyotsna Sachdeva (Member 2)**
+    - Consolidated the test case matrix from 33 to 29 cases in `Test_Case.xlsx`, regenerated `docs/Test_Cases.pdf`, and verified the results against the test evidence.
+
+    ##### **Bisman Singh Rai (Member 3)**
+    - Compiled the final report in LaTeX (TIET report class) with the UML, Gantt and test case chapter, and built the final presentation (*Introduction, Background, Problem Statement, Solution, Results*) with the architecture and pipeline flowcharts.
+
+    #### 🎯 Outcomes & Milestones
+    - Final report, presentation, 29 verified test cases and documentation published on GitHub.
+    - Live demonstration prepared for the final evaluation on 2 December 2026.

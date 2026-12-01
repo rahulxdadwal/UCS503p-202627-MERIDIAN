@@ -103,14 +103,14 @@ flowchart LR
 ## 🗺️ Multi-Milestone Development Roadmap & Gantt Timeline
 
 > [!NOTE] Detailed Gantt Chart Deliverables
-> The project maintains a complete, synchronized 11-week Gantt schedule accessible across multiple formats:
+> The project maintains a complete, synchronized 16-week Gantt schedule (Aug 5 – Dec 2, 2026):
 > 
-> - **Excel Spreadsheet (`.xlsx`)**: [`docs/GANTT-Chart/GANTT-Chart.xlsx`](../GANTT-Chart/GANTT-Chart.xlsx) (Fully styled OpenXML with calendar columns)
-> - **Printable / Numbers PDF**: [`docs/GANTT-Chart/GANTT-Chart.pdf`](../GANTT-Chart/GANTT-Chart.pdf) (3-page landscape vector layout)
+> - **Excel Spreadsheet (`.xlsx`)**: [`docs/GANTT-Chart/GANTT-Chart.xlsx`](../GANTT-Chart/GANTT-Chart.xlsx) (Fully styled OpenXML with daily calendar columns across Weeks 1–18)
+> - **Printable Landscape PDF (`.pdf`)**: [`docs/GANTT-Chart/GANTT-Chart.pdf`](../GANTT-Chart/GANTT-Chart.pdf) (3-page A3 landscape vector layout)
 
 ```mermaid
 gantt
-    title Meridian Spatial Cartographer - Milestone Timeline (Weeks 1 to 11)
+    title Meridian Spatial Cartographer - Milestone Timeline (Weeks 1 to 16)
     dateFormat YYYY-MM-DD
     axisFormat %b %d
     todayMarker stroke-width:2px,stroke:#e65100,opacity:0.7
@@ -127,17 +127,20 @@ gantt
     W7: Mid-Sem Evaluation & Defense  :done, w7, 2026-09-16, 2026-09-22
     W8: Mid-Sem Examination Period    :done, w8, 2026-09-23, 2026-10-07
 
-    section Active Architecture & Design
-    W9: Ingestion & Storage Planning  :active, w9, 2026-10-07, 2026-10-13
-    W10: Canvas Layout & Retrieval    :active, w10, 2026-10-14, 2026-10-20
-    W11: Class, Sequence & Redesign   :active, w11, 2026-10-21, 2026-10-27
+    section Architecture & Verification
+    W9: Ingestion & Storage Planning  :done, w9, 2026-10-07, 2026-10-13
+    W10: Canvas Layout & Retrieval    :done, w10, 2026-10-14, 2026-10-20
+    W11: Class, Sequence & Redesign   :done, w11, 2026-10-21, 2026-10-27
+    W12: Foundation Test Suite (15)   :done, w12, 2026-10-28, 2026-11-04
 
-    section Upcoming Implementation
-    Milestone 2 - Capture & Persistence :crit, m2, 2026-10-28, 2026-11-10
-    Milestone 3 - Spatial Canvas & UMAP :crit, m3, 2026-11-11, 2026-11-24
+    section Capstone Completion & Eval
+    W13: Capture, SQ8 Storage & Search:done, w13, 2026-11-05, 2026-11-11
+    W14: Spatial Canvas, PDF & v1.0.0 :done, w14, 2026-11-12, 2026-11-18
+    W15: UML Sync, Gantt & Audit      :done, w15, 2026-11-19, 2026-11-25
+    W16: Final Report PDF, Decks & Eval:active, w16, 2026-11-26, 2026-12-02
 ```
 
-### 📋 Phase Progress Summary (Weeks 1 to 11)
+### 📋 Phase Progress Summary (Weeks 1 to 16)
 
 | Phase | Timeline | Primary Focus | Assignees | Status & Completion |
 |---|---|---|---|:---:|
@@ -146,12 +149,17 @@ gantt
 | **Phase 3: Architectural Modeling & Initial Diagrams** | Aug 19 – Aug 25 | Level 0/1/2 DFDs, Use Case diagram, initial deck | Rahul, Jyotsna, Bisman | **100% Completed** |
 | **Phase 4: Detailed Design & Refinement** | Aug 26 – Sep 1 | DFD refinements, presentation readiness | Rahul, Jyotsna, Bisman | **100% Completed** |
 | **Phase 5: Level 0 Foundation Prototype** | Sep 2 – Sep 8 | Manifest V3 setup, WASM Transformers.js pipeline | Rahul, Jyotsna, Bisman | **100% Completed** |
-| **Phase 6: Activity Diagrams & Stage Report** | Sep 9 – Sep 15 | Swimlane modeling, ER schemas, prototype stage report | Rahul, Jyotsna, Bisman | **90% – 95% Completed** |
-| **Phase 7: Mid-Semester Evaluation & Defense** | Sep 16 – Sep 22 | Live prototype demo, data flow defense, evaluator logs | Rahul, Jyotsna, Bisman | **90% – 95% Completed** |
-| **Phase 8: Mid-Semester Examination Period** | Sep 23 – Oct 7 | Academic exams, prototype review retrospective | Team | **80% – 90% Completed** |
-| **Phase 9: Ingestion & Storage Architecture Planning** | Oct 7 – Oct 13 | Readability DOM parsing, IndexedDB/OPFS schemas | Rahul, Jyotsna, Bisman | **75% – 85% Progress** |
-| **Phase 10: Canvas Layout & Retrieval Planning** | Oct 14 – Oct 20 | UMAP projection worker, cosine SQ8, usability review | Rahul, Jyotsna, Bisman | **70% – 85% Progress** |
-| **Phase 11: Class, Sequence & UX Redesign** | Oct 21 – Oct 27 | Class & Sequence modeling, OOP code, Canvas UI wireframes | Rahul, Jyotsna, Bisman | **75% – 90% Progress** |
+| **Phase 6: Activity Diagrams & Stage Report** | Sep 9 – Sep 15 | Swimlane modeling, ER schemas, prototype stage report | Rahul, Jyotsna, Bisman | **100% Completed** |
+| **Phase 7: Mid-Semester Evaluation & Defense** | Sep 16 – Sep 22 | Live prototype demo, data flow defense, evaluator logs | Rahul, Jyotsna, Bisman | **100% Completed** |
+| **Phase 8: Mid-Semester Examination Period** | Sep 23 – Oct 7 | Academic exams, prototype review retrospective | Team | **100% Completed** |
+| **Phase 9: Ingestion & Storage Architecture Planning** | Oct 7 – Oct 13 | Readability DOM parsing, IndexedDB/OPFS schemas | Rahul, Jyotsna, Bisman | **100% Completed** |
+| **Phase 10: Canvas Layout & Retrieval Planning** | Oct 14 – Oct 20 | UMAP projection worker, cosine SQ8, usability review | Rahul, Jyotsna, Bisman | **100% Completed** |
+| **Phase 11: Class, Sequence & UX Redesign** | Oct 21 – Oct 27 | Class & Sequence modeling, OOP code, Canvas UI wireframes | Rahul, Jyotsna, Bisman | **100% Completed** |
+| **Phase 12: Foundation Test Suite & Report** | Oct 28 – Nov 4 | 15 Foundation test cases verified, Test PDF report | Rahul, Jyotsna, Bisman | **100% Completed** |
+| **Phase 13: Capture, SQ8 Storage & Cosine Search** | Nov 5 – Nov 11 | Readability, Markdown, IndexedDB/OPFS, SQ8, Search | Rahul, Jyotsna, Bisman | **100% Completed** |
+| **Phase 14: 2D Spatial Canvas, PDF & v1.0.0** | Nov 12 – Nov 18 | PDF parser, 256w/50o chunker, UMAP, 29 tests, `main.tex` | Rahul, Jyotsna, Bisman | **100% Completed** |
+| **Phase 15: UML Sync, Audit, Gantt & Journals** | Nov 19 – Nov 25 | Collaboration/Deployment UMLs, audit, Gantt & journals | Rahul, Jyotsna, Bisman | **100% Completed** |
+| **Phase 16: Final Packaging & Evaluation** | Nov 26 – Dec 2 | Final report PDF, presentations, Pages build & live demo | Rahul, Jyotsna, Bisman | **In Progress (Eval Dec 2)** |
 
 
 ### Milestone 2: Capture and Storage

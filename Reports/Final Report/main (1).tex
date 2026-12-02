@@ -1,0 +1,613 @@
+\documentclass[11pt,a4paper,oneside]{report}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs,longtable,array,tabularx}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\leftmark}
+\fancyhead[L]{\small UCS503P Software Engineering Project Report}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Include a figure if the image file exists, otherwise show a placeholder box.
+\newcommand{\safeimg}[2][width=\textwidth]{%
+  \IfFileExists{#2}{\includegraphics[#1]{#2}}%
+  {\fbox{\parbox{0.8\textwidth}{\centering\vspace{3cm}\texttt{missing: #2}\vspace{3cm}}}}}
+
+\begin{document}
+
+%================= TITLE PAGE =================
+\begin{titlepage}
+\centering
+{\large UCS503P Software Engineering Project Report\par}
+\vspace{1.5cm}
+{\Huge\bfseries Meridian: Latent Cartographer\par}
+\vspace{0.5cm}
+{\Large A Local-First Spatial Knowledge Engine and Vector Workspace\par}
+\vspace{2cm}
+{\large\bfseries Submitted by:\par}
+\vspace{0.3cm}
+\begin{tabular}{ll}
+1024160014 & Rahul Dadwal\\
+1024160133 & Jyotsna Sachdeva\\
+1024160130 & Bisman Singh Rai
+\end{tabular}\par
+\vspace{0.3cm}
+BE Third Year, Computer Science and Engineering\par
+\vspace{1.5cm}
+{\large\bfseries Submitted to:\par}
+\vspace{0.3cm}
+Dr.\ Jeelani Asif\par
+\vspace{1.5cm}
+Final Evaluation\par
+\vfill
+Computer Science and Engineering Department\par
+Thapar Institute of Engineering and Technology, Patiala\par
+\end{titlepage}
+
+%================= ABSTRACT =================
+\pagenumbering{roman}
+\chapter*{Abstract}
+\addcontentsline{toc}{chapter}{Abstract}
+Research work today is spread across many browser tabs, PDF papers, documentation pages, Markdown notes and code snippets. Browsers reduce this material to flat tab strips and bookmark folders, and keyword search fails whenever the user remembers an idea but not the exact words used by the source. Cloud-based AI assistants can search by meaning, but they send private reading material to remote servers and depend on a network connection and a paid subscription.
+
+Meridian: Latent Cartographer is a Chromium Manifest~V3 browser extension that turns captured research material into a private, searchable two-dimensional knowledge map. All processing happens on the user's device. A quantised all-MiniLM-L6-v2 transformer runs through ONNX Runtime WebAssembly inside a dedicated Web Worker and produces 384-dimensional sentence embeddings. Captured content is cleaned, chunked into overlapping 256-word windows, embedded, compressed with SQ8 scalar quantisation and stored in IndexedDB, with large binary snapshots kept in the Origin Private File System. A cosine-similarity search engine answers natural-language queries, and a layout worker projects the embeddings onto an interactive canvas where related sources sit close together.
+
+The system was delivered in seven incremental milestones and verified with 29 documented test cases and an automated Playwright test suite that runs in an offline, network-blocked browser profile. Measured results meet every stated target: search latency of 0.8 to 2.5\,ms against a 20\,ms target, 74.48\% vector storage savings against a 70\% target, warm inference latency of 7 to 12\,ms, and zero external network requests during inference.
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+%================= CH 1 =================
+\cleardoublepage
+\pagenumbering{arabic}
+\chapter{Introduction}
+
+\section{Overview}
+Students, researchers and software developers collect information from many places during a single working session. A literature review may involve twenty open tabs, several downloaded papers and a set of personal notes. A debugging session may involve documentation pages, issue threads and copied code. The browser makes it easy to open these sources but does little to help the user remember why each one mattered or how the sources relate to each other.
+
+Meridian addresses this gap. It is a browser extension that captures web pages, PDF papers, Markdown notes and code snippets, understands their meaning with a small on-device language model, and arranges them on a spatial map in which related material appears together. The user can then search the collection in plain language, such as ``how do distributed systems elect a leader'', and Meridian returns the most relevant passage even when the source never uses those exact words.
+
+\section{Objectives}
+The project set out to achieve the following objectives:
+\begin{enumerate}
+  \item Deliver a working Chromium Manifest~V3 extension that runs fully offline.
+  \item Generate dense semantic embeddings on the device, with a warm inference latency of roughly 10\,ms per input and no remote model downloads at runtime.
+  \item Capture and normalise heterogeneous sources (web pages, PDFs, Markdown notes and code snippets) into a single shared data contract.
+  \item Reduce embedding storage by at least 70\% using scalar quantisation, while keeping the loss in retrieval quality negligible.
+  \item Answer natural-language queries in under 20\,ms and present results on an interactive two-dimensional canvas.
+  \item Support portable export of the whole workspace and verify every feature with documented, reproducible tests.
+\end{enumerate}
+
+\section{Scope}
+The delivered system covers capture, extraction, chunking, local embedding, tiered storage, semantic search, the spatial canvas, workspace export and storage lifecycle management. Cloud synchronisation, multi-user collaboration, optical character recognition for scanned PDFs and publication on the Chrome Web Store are outside the scope of this semester and are listed as future work in Chapter~\ref{ch:conclusion}.
+
+\section{Organisation of the Report}
+Chapter~\ref{ch:background} reviews the background and related work. Chapter~\ref{ch:problem} states the problem and the requirements derived from it. Chapter~\ref{ch:solution} describes the proposed solution and its architecture, and Chapter~\ref{ch:impl} explains how it was implemented. Chapter~\ref{ch:uml} collects the UML diagrams, the Gantt chart and the test cases. Chapter~\ref{ch:results} presents the results, and Chapter~\ref{ch:conclusion} concludes the report.
+
+%================= CH 2 =================
+\chapter{Background and Related Work}\label{ch:background}
+
+\section{Semantic Search with Sentence Embeddings}
+Traditional search engines match the literal terms of a query against the terms of a document. This works well when the user remembers the vocabulary of the source, but it fails for paraphrases and conceptual questions. Transformer models~\cite{vaswani} changed this by learning contextual representations of text. Sentence-BERT~\cite{sbert} showed that a transformer can be fine-tuned to map whole sentences to fixed-length vectors such that the cosine similarity between two vectors reflects how close the sentences are in meaning.
+
+MiniLM~\cite{minilm} compresses a large transformer into a much smaller student model through deep self-attention distillation. The all-MiniLM-L6-v2 variant used by Meridian has six layers and produces 384-dimensional embeddings~\cite{xenova}. Its small size makes it practical to run inside a browser while still giving useful semantic retrieval quality.
+
+\section{Machine Learning in the Browser}
+WebAssembly is a portable, low-level binary format that lets compiled code run inside the browser at close to native speed~\cite{wasm}. ONNX Runtime Web uses WebAssembly to execute neural network models on the client~\cite{onnx}, and Transformers.js builds on it to provide familiar tokenisation and inference pipelines in JavaScript~\cite{transformersjs}. Together these tools allow a model such as MiniLM to run entirely inside an extension page, without a server.
+
+\section{Browser Extension Platform}
+Chromium's Manifest~V3 replaces long-lived background pages with event-driven service workers that the browser may suspend at any time~\cite{sw}. Extensions must therefore keep their background logic stateless and move heavy computation into extension pages, Web Workers or offscreen documents~\cite{offscreen}. Manifest~V3 also enforces a strict content security policy that forbids remotely hosted code, which suits a design in which the model and runtime are packaged inside the extension.
+
+\section{Client-Side Storage}
+IndexedDB is a transactional, indexed object store available to every web origin and is well suited to structured records such as documents, chunks and vectors~\cite{idb}. The Origin Private File System (OPFS) provides fast, origin-scoped file storage for larger binary objects such as page snapshots~\cite{opfs}. Splitting data between the two keeps queries fast while still allowing heavy assets to be stored locally.
+
+\section{Vector Compression}
+Storing many 384-dimensional Float32 vectors quickly consumes memory and disk space. Vector quantisation trades a small amount of precision for a large reduction in size; product quantisation~\cite{pq} is the best-known example for nearest-neighbour search. Meridian uses the simpler scalar variant, SQ8, which maps each component to a signed 8-bit integer and cuts storage by about three quarters.
+
+\section{Dimensionality Reduction for Visual Maps}
+To place documents on a screen, high-dimensional embeddings must be projected into two dimensions while keeping similar items close together. UMAP~\cite{umap} is a widely used manifold learning method for this purpose. Meridian combines a UMAP-style projection with a spring-force relaxation step so that cards do not overlap on the canvas.
+
+\section{Local-First Software}
+Kleppmann et al.~\cite{localfirst} describe local-first software as applications in which the primary copy of the user's data lives on their own device, so that the software keeps working offline and the user retains ownership of their data. Meridian follows this philosophy: there is no account, no server and no telemetry.
+
+\section{Comparison with Existing Tools}
+Table~\ref{tab:compare} compares Meridian with the tools that students and researchers typically use today.
+
+\begin{table}[htbp]
+\centering
+\caption{Comparison of Meridian with existing approaches}\label{tab:compare}
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{3.2cm}XXXX@{}}
+\toprule
+Capability & Bookmarks and tab groups & Note-taking apps & Cloud AI assistants & Meridian\\
+\midrule
+Search by meaning & No & Limited & Yes & Yes\\
+Works offline & Yes & Partly & No & Yes\\
+Data stays on device & Yes & Depends & No & Yes\\
+Passage-level results & No & No & Sometimes & Yes\\
+Visual map of sources & No & Manual graphs & No & Automatic\\
+Ongoing cost & None & Often paid & Subscription & None\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%================= CH 3 =================
+\chapter{Problem Statement and Requirements}\label{ch:problem}
+
+\section{Problem Statement}
+Students, researchers and developers lose context when useful information is scattered across flat browser tab lists, bookmarks, local documents and code references. Existing organisation methods depend on file names, URLs, folder placement or exact keywords. They do not preserve the semantic relationship between sources, nor the specific passage that made a source relevant. Cloud tools that do search by meaning require the user to give up privacy, pay a subscription and stay online.
+
+The project must therefore provide a private and responsive way to capture heterogeneous research material, extract its structure, index it by meaning, store it locally, and support both visual and textual retrieval, all within the restrictions of a Manifest~V3 browser extension and without a server or a paid inference API.
+
+\section{Intended Users}
+\begin{itemize}
+  \item \textbf{Students} carrying out literature reviews, preparing reports or collecting sources across several subjects.
+  \item \textbf{Researchers} organising papers, articles and notes by idea rather than by folder.
+  \item \textbf{Developers} saving documentation, technical articles, debugging references and code blocks for later retrieval.
+\end{itemize}
+
+\section{Functional Requirements}
+The project tracks 39 functional requirements (FR-01 to FR-39). Table~\ref{tab:fr} groups them by area; all of them are implemented and verified.
+
+\begin{table}[htbp]
+\centering
+\caption{Functional requirements grouped by area}\label{tab:fr}
+\small
+\begin{tabularx}{\textwidth}{@{}p{2.4cm}p{3cm}X@{}}
+\toprule
+IDs & Area & Summary\\
+\midrule
+FR-01 to 09 & Extension and embedding & MV3 packaging, workspace tab, local MiniLM inference in a Web Worker, 384-dimension normalised vectors, no remote downloads, diagnostic view.\\
+FR-10 to 18 & Capture and chunking & Explicit tab capture, Readability extraction with fallback, duplicate URL detection, Lightweight and Deep Focus modes, 256/50-word chunks with heading and page metadata, centroid vectors.\\
+FR-19 to 25 & Storage and import & IndexedDB records, OPFS snapshots, persistence across restarts, PDF, Markdown and code snippet import.\\
+FR-26 to 28 & Search & Local query embedding, cosine ranking and passage highlighting.\\
+FR-29 to 34 & Spatial canvas & Interactive cards, pan and zoom, drag, pin, inspect and reopen, on-demand map reorganisation and an accessible list view.\\
+FR-35 to 39 & Lifecycle and export & Storage quota view, pinned-safe cleanup, JSON workspace export and import, standalone offline HTML archive.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Non-Functional Requirements}
+\begin{itemize}
+  \item \textbf{Privacy:} all text, vectors and queries stay on the device; no analytics, telemetry or API keys.
+  \item \textbf{Offline autonomy:} embedding, search and canvas navigation work without an internet connection, using model files bundled in the extension.
+  \item \textbf{Performance:} search retrieval latency of at most 20\,ms, canvas rendering at 55 to 60 FPS, and tab ingestion within 1.5\,s.
+  \item \textbf{Storage efficiency:} at least 70\% vector storage savings; heavy previews in OPFS with a 7-day purge of unpinned items.
+  \item \textbf{Maintainability:} stateless background service, shared TypeScript contracts and checksum-verified model assets.
+\end{itemize}
+
+%================= CH 4 =================
+\chapter{Proposed Solution}\label{ch:solution}
+
+\section{Solution Overview}
+Meridian is built around one idea: every saved source becomes a point in a shared semantic space, and that space is shown to the user as a map. The workflow is:
+\begin{enumerate}
+  \item The user captures the active tab, or imports a PDF, a Markdown note or a code snippet.
+  \item Meridian extracts the readable content and, in Deep Focus mode, splits it into overlapping chunks.
+  \item The on-device model converts each chunk into a 384-dimensional vector.
+  \item Vectors are quantised and stored in IndexedDB; screenshots go to OPFS.
+  \item The item appears as a card on the canvas, near other items with similar meaning.
+  \item The user asks a question in natural language and Meridian highlights the best matching cards and passages.
+  \item The user opens a passage in the inspector, or exports the workspace.
+\end{enumerate}
+
+\section{System Architecture}
+Meridian separates user interface, background orchestration, model inference, layout computation and storage into different execution contexts, so that heavy work never blocks the interface. Table~\ref{tab:contexts} summarises the responsibilities of each context.
+
+\begin{table}[htbp]
+\centering
+\caption{Execution contexts and their responsibilities}\label{tab:contexts}
+\small
+\begin{tabularx}{\textwidth}{@{}p{3.2cm}Xp{3cm}@{}}
+\toprule
+Context & Responsibilities & Communication\\
+\midrule
+UI page (React and Canvas) & User interaction, canvas rendering, search input & DOM events, React state\\
+Background service worker & Tab capture, script injection, opening the workspace & Chrome runtime messages\\
+Inference Web Worker & MiniLM embedding through ONNX Runtime WASM & Typed \texttt{postMessage}\\
+Layout Web Worker & Projection from 384 to 2 dimensions and force relaxation & Structured cloning\\
+Storage engine & IndexedDB (\texttt{meridian-db}) and OPFS files & Asynchronous web storage APIs\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Ingestion and Chunking Pipeline}
+Raw HTML, PDF and Markdown inputs are converted into sanitised blocks that keep headings, paragraphs, code and tables. In Deep Focus mode, documents longer than 256 words are split with a sliding window that overlaps by 50 words:
+\begin{equation}
+  \text{step} = \text{window} - \text{overlap} = 256 - 50 = 206 \text{ words.}
+\end{equation}
+The overlap ensures that an idea spanning a chunk boundary is still captured whole by at least one chunk. Each chunk keeps its parent heading, page number and source URL.
+
+\section{SQ8 Scalar Quantisation}
+A 384-dimensional Float32 vector occupies $384 \times 4 = 1536$ bytes. Meridian maps each component $v_i$ to a signed 8-bit integer $q_i \in [-128, 127]$:
+\begin{equation}
+  s = \frac{\max(v) - \min(v)}{254}, \qquad
+  q_i = \operatorname{round}\!\left(\frac{v_i - \min(v)}{s}\right) - 128.
+\end{equation}
+The original value is approximately recovered as
+\begin{equation}
+  \hat{v}_i = (q_i + 128)\, s + \min(v).
+\end{equation}
+Including an 8-byte header for the scale and offset, a quantised vector takes $384 + 8 = 392$ bytes, a saving of
+\begin{equation}
+  \frac{1536 - 392}{1536} \approx 74.48\%.
+\end{equation}
+
+\section{Semantic Search}
+A query is embedded with the same model and compared with every stored vector using cosine similarity,
+\begin{equation}
+  \cos(a, b) = \frac{a \cdot b}{\lVert a \rVert\, \lVert b \rVert}.
+\end{equation}
+Because the vectors are normalised, this reduces to a dot product. For collections of the size a single user builds, an exhaustive in-memory scan is fast enough to meet the 20\,ms target without an approximate index.
+
+\section{Spatial Layout}
+The layout worker turns semantic distance into screen position in four steps:
+\begin{enumerate}
+  \item compute pairwise cosine distances $d_{ij} = \sqrt{2\,(1 - \cos(v_i, v_j))}$;
+  \item seed initial two-dimensional positions;
+  \item apply spring forces $F_{\text{spring}} = -k_s (r_{ij} - d_{ij})$ together with repulsive forces $F_{\text{rep}} = k_r / r_{ij}^2$ whenever two cards are closer than 160\,px;
+  \item keep pinned cards fixed so that the user's own arrangement is preserved.
+\end{enumerate}
+
+\section{Technology Stack}
+\begin{table}[htbp]
+\centering
+\caption{Technology stack}\label{tab:stack}
+\small
+\begin{tabularx}{\textwidth}{@{}p{4cm}X@{}}
+\toprule
+Layer & Technology\\
+\midrule
+Platform & Chromium Manifest V3 extension\\
+Language and build & TypeScript 5.9, Vite 8, Node.js 22\\
+User interface & React 19, HTML5 Canvas\\
+Model inference & Transformers.js 3.8, ONNX Runtime Web (WASM), quantised all-MiniLM-L6-v2\\
+Extraction & Mozilla Readability, custom Markdown and PDF parsers\\
+Storage & IndexedDB, Origin Private File System\\
+Testing & Playwright with an offline Chromium profile\\
+Documentation & \LaTeX, MkDocs Material on GitHub Pages, draw.io\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%================= CH 5 =================
+\chapter{Implementation}\label{ch:impl}
+
+\section{Development Methodology}
+The team followed an incremental, risk-first process. The riskiest assumption was whether a browser extension could load a packaged model, run it in a Web Worker through WebAssembly and produce meaningful embeddings without network access. That was built and verified first; capture, storage, search and the canvas were added in later milestones. Each milestone had an observable acceptance condition, and shared TypeScript contracts were fixed before parallel work began.
+
+\begin{table}[htbp]
+\centering
+\caption{Implementation milestones}\label{tab:milestones}
+\small
+\begin{tabularx}{\textwidth}{@{}p{0.8cm}p{3.6cm}X@{}}
+\toprule
+No. & Milestone & Outcome\\
+\midrule
+1 & Foundation prototype & MV3 extension with a WASM MiniLM embedding worker and offline verification.\\
+2 & Capture and tiered storage & Readability extraction, Markdown parser, IndexedDB store, SQ8 quantisation and OPFS snapshots.\\
+3 & Intent search & In-memory cosine ranking within the latency target.\\
+4 & Deep research ingestion & PDF parsing with page numbers, 256/50 chunker and the passage inspector.\\
+5 & Spatial canvas & 60 FPS canvas with culling, layout worker, collision physics and pinning.\\
+6 & Portability & JSON workspace export and import, standalone HTML archive and 7-day snapshot purge.\\
+7 & Verification and reporting & Playwright harness, 29 documented test cases and final documentation.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Code Organisation}
+The extension source lives under \texttt{code/extension/src/} and is divided into the following modules:
+\begin{itemize}
+  \item \texttt{background/}: the Manifest~V3 service worker that opens the workspace and orchestrates tab capture.
+  \item \texttt{extraction/}: web page, Markdown, PDF and code snippet extraction, and the sliding-window chunker.
+  \item \texttt{workers/}: the embedding and layout workers and their typed clients.
+  \item \texttt{storage/}: the IndexedDB manager, SQ8 quantisation and the OPFS snapshot store.
+  \item \texttt{search/}: the cosine-similarity search engine.
+  \item \texttt{layout/}: projection and spring-force relaxation.
+  \item \texttt{ui/}: the React workspace, the spatial canvas and the passage inspector.
+  \item \texttt{export/}: workspace JSON and standalone HTML export.
+  \item \texttt{shared/}: data contracts shared by every module.
+\end{itemize}
+
+\section{Offline Guarantees}
+The model weights, tokenizer files and WASM runtime are copied into the extension at build time and their SHA-256 hashes are recorded in \texttt{assets.lock.json}; the build fails if any file differs. Transformers.js is configured to refuse remote model loading, and the embedding worker wraps \texttt{fetch} to reject any non-extension origin. The only network access the extension makes is when the user explicitly asks it to capture a page by URL; embedding, storage, search and the canvas never contact a server.
+
+\section{User Interface}
+The workspace page combines the spatial canvas, the intent search bar, the ingestion station, the export and storage controls, and an embedding diagnostic panel. Figures~\ref{fig:ui1} to~\ref{fig:ui3} show the interface running in Chromium. In Figure~\ref{fig:ui2}, nine sample documents on distributed systems, deep learning and web development were imported, and the question ``how do servers elect a leader'' ranks the Raft and Paxos documents first, retrieved in 2.2\,ms.
+
+\begin{figure}[htbp]
+\centering
+\safeimg[width=0.75\textwidth]{figures/ui_workspace.png}
+\caption{Meridian workspace: header metrics, navigation, spatial canvas and intent search}\label{fig:ui1}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\safeimg[width=0.85\textwidth]{figures/ui_search.png}
+\caption{Intent search: the question ``how do servers elect a leader'' ranks the consensus documents first, with the matching passage and cosine score}\label{fig:ui2}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\safeimg[width=0.85\textwidth]{figures/ui_diagnostic.png}
+\caption{Embedding diagnostic panel reporting a local 384-dimension embedding in 7.5\,ms}\label{fig:ui3}
+\end{figure}
+
+%================= CH 6 =================
+\chapter{UML Diagrams, Gantt Chart and Test Cases}\label{ch:uml}
+This chapter collects the design and planning artefacts of the project in one place: the UML and system models, the project schedule and the complete set of test cases. The source files for every diagram are kept in their own folder under \texttt{docs/diagrams/} in the project repository.
+
+\section{UML Diagrams}
+
+\subsection{Use Case Diagram}
+The use case diagram (Figure~\ref{fig:usecase}) shows the researcher and the knowledge curator interacting with Meridian to ingest tabs, build the spatial map, search by intent and export the workspace, supported by the browser runtime, the on-device model and local storage.
+\begin{figure}[htbp]
+\centering
+\safeimg[width=\textwidth]{diagrams/usecase.png}
+\caption{Use case diagram}\label{fig:usecase}
+\end{figure}
+
+\subsection{Class Diagram}
+The class diagram (Figure~\ref{fig:class}) shows the main classes and data contracts, including the extracted document, chunk, quantised vector and canvas item types, and the services that create and use them.
+\begin{figure}[htbp]
+\centering
+\safeimg[angle=90,height=0.7\textheight]{diagrams/class.png}
+\caption{Class diagram}\label{fig:class}
+\end{figure}
+
+\subsection{Sequence Diagram}
+The sequence diagram (Figure~\ref{fig:seq}) traces a capture request from the user through the background worker, extraction, the embedding worker and storage, and back to the canvas.
+\begin{figure}[htbp]
+\centering
+\safeimg[angle=90,height=0.7\textheight]{diagrams/sequence.png}
+\caption{Sequence diagram}\label{fig:seq}
+\end{figure}
+
+\subsection{Activity Diagram}
+The activity diagram (Figure~\ref{fig:activity}) models the control flow of capture, ingestion, search and export, including the decision points for capture mode and duplicate detection.
+\begin{figure}[htbp]
+\centering
+\safeimg[height=0.7\textheight]{diagrams/activity.png}
+\caption{Activity diagram}\label{fig:activity}
+\end{figure}
+
+\subsection{Collaboration Diagrams}
+The collaboration diagrams (Figures~\ref{fig:collab1} to~\ref{fig:collab3}) show the numbered messages exchanged between objects for three key scenarios.
+\begin{figure}[htbp]
+\centering
+\safeimg[width=\textwidth]{diagrams/collab1.png}
+\caption{Collaboration diagram 1: web page capture and ingestion}\label{fig:collab1}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\safeimg[angle=90,height=0.7\textheight]{diagrams/collab2.png}
+\caption{Collaboration diagram 2}\label{fig:collab2}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\safeimg[width=\textwidth]{diagrams/collab3.png}
+\caption{Collaboration diagram 3}\label{fig:collab3}
+\end{figure}
+
+\subsection{Swimlane Diagram}
+The swimlane diagram (Figure~\ref{fig:swim}) assigns each step of the workflow to the component responsible for it.
+\begin{figure}[htbp]
+\centering
+\safeimg[height=0.7\textheight]{diagrams/swimlane.png}
+\caption{Swimlane diagram}\label{fig:swim}
+\end{figure}
+
+\subsection{Deployment Diagram}
+The deployment diagram (Figure~\ref{fig:deploy}) shows how the extension's components are deployed inside the user's Chromium browser on a single device.
+\begin{figure}[htbp]
+\centering
+\safeimg[width=0.8\textwidth]{diagrams/deployment.png}
+\caption{Deployment diagram}\label{fig:deploy}
+\end{figure}
+
+\subsection{Entity Relationship Diagram}
+The ER diagram (Figure~\ref{fig:er}) describes the entities stored in \texttt{meridian-db} and their relationships.
+\begin{figure}[htbp]
+\centering
+\safeimg[height=0.7\textheight]{diagrams/er.png}
+\caption{Entity relationship diagram}\label{fig:er}
+\end{figure}
+
+\subsection{Data Flow Diagrams}
+The data flow diagrams model the system at three levels of detail: the context diagram (Figure~\ref{fig:dfd0}), the major processes and data stores (Figure~\ref{fig:dfd1}) and the internal workflow (Figure~\ref{fig:dfd2}).
+\begin{figure}[htbp]
+\centering
+\safeimg[angle=90,height=0.7\textheight]{diagrams/dfd0.png}
+\caption{Data flow diagram, level 0}\label{fig:dfd0}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\safeimg[angle=90,height=0.7\textheight]{diagrams/dfd1.png}
+\caption{Data flow diagram, level 1}\label{fig:dfd1}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\safeimg[angle=90,height=0.7\textheight]{diagrams/dfd2.png}
+\caption{Data flow diagram, level 2}\label{fig:dfd2}
+\end{figure}
+
+\section{Gantt Chart}
+The project ran from 5 August 2026 to the final evaluation in December 2026. Work was divided into phases covering team formation and problem identification, the proposal and requirements, architectural modelling, detailed design, and the seven implementation milestones. Figures~\ref{fig:gantt1} to~\ref{fig:gantt3} reproduce the Gantt chart with the owner and progress of every task.
+\begin{figure}[htbp]
+\centering
+\safeimg[angle=90,height=0.75\textheight]{diagrams/gantt1.png}
+\caption{Gantt chart, part 1 of 3}\label{fig:gantt1}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\safeimg[angle=90,height=0.75\textheight]{diagrams/gantt2.png}
+\caption{Gantt chart, part 2 of 3}\label{fig:gantt2}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\safeimg[angle=90,height=0.75\textheight]{diagrams/gantt3.png}
+\caption{Gantt chart, part 3 of 3}\label{fig:gantt3}
+\end{figure}
+
+\section{Test Cases}
+The project maintains 29 documented test cases covering all seven milestones. They include 18 positive, 5 negative, 4 boundary and 2 performance tests, and all 29 pass. Table~\ref{tab:tests} lists them; the full specification, with preconditions, test data, steps, expected and actual results, is provided in \texttt{docs/Test\_Cases.pdf}.
+
+\small
+\begin{longtable}{@{}p{2.3cm}p{2.3cm}p{5.8cm}p{1.8cm}p{1cm}@{}}
+\caption{Test cases}\label{tab:tests}\\
+\toprule
+ID & Module & Scenario & Type & Status\\
+\midrule
+\endfirsthead
+\multicolumn{5}{c}{\tablename\ \thetable\ (continued)}\\
+\toprule
+ID & Module & Scenario & Type & Status\\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+MER-FND-001 & Extension Lifecycle & Launch extension diagnostic workspace via Chromium toolbar action & Positive & Pass\\
+MER-FND-002 & Diagnostic UI & Disable embedding trigger button for empty or whitespace-only textarea input & Negative & Pass\\
+MER-FND-003 & Diagnostic UI & Enforce upper input boundary at \texttt{MAX\_INPUT\_CHARACTERS} (12,000 characters) & Boundary & Pass\\
+MER-FND-004 & Embedding Engine & Generate normalized 384-dimensional dense semantic vector from valid text input & Positive & Pass\\
+MER-FND-005 & Embedding Engine & Verify warm-model inference performance acceleration on repeated calls & Positive & Pass\\
+MER-FND-006 & Vector Space Topology & Verify semantic discrimination: related texts yield higher cosine similarity than unrelated texts & Positive & Pass\\
+MER-FND-007 & Vector Space Topology & Verify mathematical identity boundary: identical inputs produce unit cosine similarity (1.000000) & Boundary & Pass\\
+MER-FND-008 & Network Isolation & Guarantee zero external network requests during local embedding, and block external navigation in the offline profile & Negative & Pass\\
+MER-FND-010 & Worker Security & Intercept and reject unauthorized external fetch calls from inside Web Worker & Negative & Pass\\
+MER-FND-011 & Asset Integrity & Detect tampered model binary via SHA-256 hash check and prevent corrupted execution & Negative & Pass\\
+MER-FND-012 & Content Security Policy & Enforce strict MV3 CSP preventing inline script evaluation and unauthorized remote scripts & Negative & Pass\\
+MER-FND-013 & Worker Concurrency & Serialize rapid sequential inference requests via worker promise queue & Boundary & Pass\\
+MER-FND-014 & Worker Lifecycle & Terminate Web Worker cleanly and reject pending requests on client disposal & Positive & Pass\\
+MER-EXT-001 & Extraction Engine & Extract readable webpage DOM content preserving headings, paragraphs, code, and tables & Positive & Pass\\
+MER-EXT-002 & Extraction Engine & Parse hierarchical Markdown notes and extract AST blocks and code language tags & Positive & Pass\\
+MER-EXT-003 & Extraction Engine & Segment long documents into 256-word overlapping chunks (50-word overlap) for Deep Focus Mode & Positive & Pass\\
+MER-STO-001 & Storage Engine & Initialize IndexedDB (\texttt{meridian-db} v1) and execute atomic CRUD operations across stores & Positive & Pass\\
+MER-STO-002 & Storage Engine & Perform SQ8 scalar quantization reducing Float32 embeddings memory footprint by $>$70\% & Positive & Pass\\
+MER-STO-003 & Storage Engine & Verify SQ8 quantization mathematical fidelity ($<$0.005 cosine similarity error bound) & Boundary & Pass\\
+MER-STO-004 & Storage Engine & Detect duplicate URL during ingestion and trigger update workflow without node duplication & Positive & Pass\\
+MER-STO-005 & Storage Engine & Store snapshots in OPFS (IndexedDB fallback) and run the 7-day LRU purge while protecting pinned items & Positive & Pass\\
+MER-SRH-001 & Vector Search & Execute real-time in-memory cosine similarity search across multi-item vector collection & Positive & Pass\\
+MER-SRH-002 & Vector Search & Guarantee sub-20\,ms Search Retrieval Latency (SRL) with zero network requests, in the offline benchmark profile & Performance & Pass\\
+MER-CAN-001 & Spatial Canvas & Manage 2D spatial canvas items with coordinate persistence and pin/unpin toggles & Positive & Pass\\
+MER-PDF-001 & Extraction Engine & Extract research paper PDF text streams with 1-based page number references & Positive & Pass\\
+MER-UMP-001 & Layout Engine & Project 384D semantic embeddings to 2D coordinates with spring-force collision relaxation & Positive & Pass\\
+MER-CAN-002 & Spatial Canvas & Render infinite 2D spatial canvas with viewport culling maintaining 60 FPS animation loop & Performance & Pass\\
+MER-EXP-001 & Export Engine & Export and restore complete workspace bundle JSON with full coordinate and vector fidelity & Positive & Pass\\
+MER-EXP-002 & Export Engine & Generate self-contained standalone offline HTML archive with zero external dependencies & Positive & Pass\\
+\end{longtable}
+\normalsize
+
+%================= CH 7 =================
+\chapter{Results and Evaluation}\label{ch:results}
+
+\section{Performance Against Targets}
+All benchmarks were run in Chromium with an offline profile in which every outbound connection is sent to a blackhole proxy. Table~\ref{tab:perf} compares the measured values with the targets set in the requirements.
+
+\begin{table}[htbp]
+\centering
+\caption{Measured performance against targets}\label{tab:perf}
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+Metric & Target & Measured & Result\\
+\midrule
+Search retrieval latency & $\le$ 20\,ms & 0.8 to 2.5\,ms & Pass\\
+Vector storage reduction & $\ge$ 70\% & 74.48\% & Pass\\
+Quantisation cosine error & $<$ 0.005 & $<$ 0.002 & Pass\\
+Cold inference latency & $\le$ 1000\,ms & 300 to 340\,ms & Pass\\
+Warm inference latency & $\le$ 15\,ms & 7.1 to 11.8\,ms & Pass\\
+Canvas frame rate & 55 to 60 FPS & 60 FPS & Pass\\
+External network requests & 0 & 0 & Pass\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Offline Verification}
+The automated offline test launches a fresh Chromium profile with the proxy set to \texttt{127.0.0.1:9} and DNS resolution disabled. During embedding, every request made by the page was to a \texttt{chrome-extension://} URL: the workspace page, its scripts, the tokenizer and model files, and the WASM runtime. An attempt to open an external page was blocked. In this run the first (cold) embedding took 309.5\,ms and later ones took 13\,ms and 7.5\,ms.
+
+\section{Semantic Quality}
+Table~\ref{tab:sim} shows that related texts score much higher than unrelated ones, which is what allows the canvas to form meaningful clusters.
+
+\begin{table}[htbp]
+\centering
+\caption{Cosine similarity for related and unrelated content}\label{tab:sim}
+\small
+\begin{tabularx}{\textwidth}{@{}XXr@{}}
+\toprule
+Query or text pair & Compared with & Cosine\\
+\midrule
+``A cat is sleeping on a warm windowsill.'' & a paraphrase about a kitten by a sunny window & 0.589\\
+``A cat is sleeping on a warm windowsill.'' & a sentence about database transactions & $-0.069$\\
+``Raft consensus and election timers'' & distributed systems document & 0.790\\
+``Raft consensus and election timers'' & deep learning document & 0.066\\
+``gradient descent neural network weights backpropagation'' & deep learning document & 0.625\\
+``gradient descent neural network weights backpropagation'' & distributed systems document & 0.166\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+For the Raft query the gap between the relevant and the unrelated document is 0.724, and for the gradient descent query it is 0.459, so the correct document is ranked first in both cases.
+
+\section{Test Summary}
+All 29 documented test cases pass (Table~\ref{tab:tests}). The automated Playwright suite, organised into five specification files covering offline behaviour, extraction and storage, URL capture, spatial layout and export, and the core algorithms, completes with no failures.
+
+\section{Discussion}
+The results confirm that a useful semantic workspace does not need a server. Local inference is fast enough to embed captured content in real time, quantisation removes most of the storage cost without affecting ranking, and an exhaustive search over a personal collection is far below the latency budget. The main limitations are that very large collections would eventually need an approximate index, that scanned PDFs without a text layer cannot yet be read, and that capturing some pages requires the user to grant the extension access to that site.
+
+%================= CH 8 =================
+\chapter{Conclusion and Future Work}\label{ch:conclusion}
+
+\section{Conclusion}
+Meridian shows that on-device machine learning, client-side vector search and an interactive spatial map can run together inside an ordinary browser extension. By combining Transformers.js, WebAssembly, IndexedDB, OPFS and HTML5 Canvas, the system gives users semantic search over their own research material with full data ownership, no running costs and response times well inside the targets. All seven milestones were delivered, all 39 functional requirements are implemented, and all 29 test cases pass.
+
+\section{Future Work}
+\begin{itemize}
+  \item On-device OCR for scanned PDFs, accelerated with WebGPU.
+  \item Hierarchical clustering with semantic zoom on the canvas.
+  \item An approximate nearest-neighbour index for very large collections.
+  \item Optional end-to-end encrypted synchronisation between a user's own devices.
+  \item Publication on the Chrome Web Store.
+\end{itemize}
+
+%================= REFERENCES =================
+\begin{thebibliography}{99}
+\addcontentsline{toc}{chapter}{References}
+\bibitem{vaswani} Ashish Vaswani et al. ``Attention Is All You Need''. In: \emph{Advances in Neural Information Processing Systems}. Vol.~30. 2017.
+\bibitem{sbert} Nils Reimers and Iryna Gurevych. ``Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks''. In: \emph{Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)}. 2019, pp.~3982--3992.
+\bibitem{minilm} Wenhui Wang et al. ``MiniLM: Deep Self-Attention Distillation for Task-Agnostic Compression of Pre-Trained Transformers''. In: \emph{Advances in Neural Information Processing Systems}. Vol.~33. 2020, pp.~5776--5788.
+\bibitem{xenova} Xenova. \emph{all-MiniLM-L6-v2 for Transformers.js}. \url{https://huggingface.co/Xenova/all-MiniLM-L6-v2} (visited on 09/16/2026).
+\bibitem{wasm} Andreas Haas et al. ``Bringing the Web up to Speed with WebAssembly''. In: \emph{Proceedings of the 38th ACM SIGPLAN Conference on Programming Language Design and Implementation (PLDI)}. 2017, pp.~185--200.
+\bibitem{onnx} Microsoft. \emph{ONNX Runtime Web}. \url{https://onnxruntime.ai/docs/get-started/with-javascript/web.html} (visited on 09/16/2026).
+\bibitem{transformersjs} Hugging Face. \emph{Transformers.js Documentation}. \url{https://huggingface.co/docs/transformers.js/} (visited on 09/16/2026).
+\bibitem{sw} Google Chrome Developers. \emph{Extension Service Workers}. \url{https://developer.chrome.com/docs/extensions/develop/concepts/service-workers} (visited on 09/16/2026).
+\bibitem{offscreen} Google Chrome Developers. \emph{Offscreen Documents in Chrome Extensions}. \url{https://developer.chrome.com/docs/extensions/reference/api/offscreen} (visited on 09/16/2026).
+\bibitem{idb} Mozilla Developer Network. \emph{IndexedDB API}. \url{https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API} (visited on 09/16/2026).
+\bibitem{opfs} Mozilla Developer Network. \emph{Origin Private File System}. \url{https://developer.mozilla.org/en-US/docs/Web/API/File_System_API/Origin_private_file_system} (visited on 09/16/2026).
+\bibitem{pq} Herv\'e J\'egou, Matthijs Douze, and Cordelia Schmid. ``Product Quantization for Nearest Neighbor Search''. In: \emph{IEEE Transactions on Pattern Analysis and Machine Intelligence} 33.1 (2011), pp.~117--128.
+\bibitem{umap} Leland McInnes, John Healy, and James Melville. ``UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction''. In: \emph{arXiv preprint arXiv:1802.03426} (2018).
+\bibitem{localfirst} Martin Kleppmann et al. ``Local-First Software: You Own Your Data, in Spite of the Cloud''. In: \emph{Proceedings of the 2019 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software (Onward!)}. 2019, pp.~154--178.
+\end{thebibliography}
+
+\end{document}

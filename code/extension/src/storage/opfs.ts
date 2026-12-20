@@ -87,11 +87,23 @@ export class SnapshotStore {
   }
 
   /**
-   * Automated LRU Purge: deletes unpinned snapshots older than maxAgeMs (default 7 days).
+   * Age-based cleanup: deletes unpinned snapshots older than maxAgeMs (default 7 days).
    */
   async purgeOldSnapshots(pinnedIds: Set<string>, maxAgeMs = 7 * 24 * 60 * 60 * 1000): Promise<number> {
     const cutoff = Date.now() - maxAgeMs;
     let purgedCount = 0;
+    if (await this.checkOpfs()) {
+      const root = await navigator.storage.getDirectory();
+      const dir = await root.getDirectoryHandle('snapshots', { create: true });
+      for await (const [name, handle] of dir.entries()) {
+        if (handle.kind !== 'file' || !name.endsWith('.webp') || pinnedIds.has(name.slice(0, -5))) continue;
+        const file = await (handle as FileSystemFileHandle).getFile();
+        if (file.lastModified < cutoff) {
+          await dir.removeEntry(name);
+          purgedCount++;
+        }
+      }
+    }
 
     const db = await this.openIdb();
     return new Promise((resolve, reject) => {
@@ -108,10 +120,10 @@ export class SnapshotStore {
             purgedCount++;
           }
           cursor.continue();
-        } else {
-          resolve(purgedCount);
         }
       };
+      tx.oncomplete = () => { db.close(); resolve(purgedCount); };
+      tx.onabort = () => { db.close(); reject(tx.error); };
       req.onerror = () => reject(tx.error);
     });
   }

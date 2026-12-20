@@ -63,7 +63,7 @@ export function App() {
   useEffect(() => {
     const instance = new EmbeddingClient();
     client.current = instance;
-    void refreshWorkspace();
+    void refreshWorkspace(true);
     return () => {
       instance.dispose();
       layoutClient.dispose();
@@ -71,10 +71,16 @@ export function App() {
     };
   }, []);
 
-  async function refreshWorkspace() {
+  async function refreshWorkspace(cleanup = false) {
     try {
       const items = await db.listCanvasItems();
       setCanvasItems(items);
+      // Use the persisted pin state before React renders the first set of cards.
+      if (cleanup) {
+        const pinned = new Set(items.filter(item => item.pinned).map(item => item.id));
+        await snapshotStore.purgeOldSnapshots(pinned).catch(() =>
+          setCaptureStatus('Preview cleanup failed. Retry from storage settings.'));
+      }
       const currentStats = await db.getStorageStats();
       setStats(currentStats);
     } catch {
@@ -843,11 +849,11 @@ export function App() {
           <div>
             <h3>Storage Hygiene &amp; Quota Maintenance</h3>
             <p className="hint">
-              Origin Private File System (OPFS) and IndexedDB cache visual thumbnails. Unpinned previews older than 7 days can be purged automatically without affecting pinned items.
+              Origin Private File System (OPFS) and IndexedDB cache visual thumbnails. Unpinned previews older than 7 days are removed when the workspace opens. Pinned previews are kept.
             </p>
             <div style={{ display: 'flex', gap: '12px' }}>
               <button className="secondary" onClick={() => void handlePurgeSnapshots()}>
-                🧹 Purge Unpinned Snapshots (7-day LRU)
+                🧹 Purge Unpinned Snapshots (7 days)
               </button>
               <button
                 className="danger"

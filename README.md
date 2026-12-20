@@ -8,7 +8,7 @@
 [![TypeScript 5.9](https://img.shields.io/badge/Language-TypeScript%205.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![WASM + ONNX](https://img.shields.io/badge/Inference-ONNX%20Runtime%20WASM-FF6F00?style=for-the-badge&logo=webassembly&logoColor=white)](https://onnxruntime.ai/)
 [![Vite 8](https://img.shields.io/badge/Bundler-Vite%208-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Test Suite](https://img.shields.io/badge/Playwright%20Tests-10%2F10%20Passing-brightgreen?style=for-the-badge&logo=playwright&logoColor=white)](code/extension/tests/)
+[![Test Suite](https://img.shields.io/badge/Playwright%20Tests-12%2F12%20Passing-brightgreen?style=for-the-badge&logo=playwright&logoColor=white)](code/extension/tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 [![Institution](https://img.shields.io/badge/TIET-UCS503P%20Capstone-crimson?style=for-the-badge)](https://www.thapar.edu/)
 
@@ -17,11 +17,17 @@
   100% on-device neural vector embeddings • Sub-20ms cosine intent search • SQ8 scalar quantization • Zero cloud telemetry.
 </p>
 
-[📦 Download Release (v1.0.0)](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/releases/tag/v1.0.0) • [🌐 Live Documentation Site](https://rahulxdadwal.github.io/UCS503p-202627-MERIDIAN/) • [📄 Academic Capstone Report](project-report-final/main.tex) • [📊 Verified Test Matrix](Test_Case.xlsx) • [🛠️ Architecture Handoff Log](code/extension/HANDOFF.md)
+[📦 Download Release (v1.1.0)](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/releases/tag/v1.1.0) • [🌐 Live Documentation Site](https://rahulxdadwal.github.io/UCS503p-202627-MERIDIAN/) • [📄 Academic Capstone Report](project-report-final/main.tex) • [📊 Verified Test Matrix](Test_Case.xlsx) • [🛠️ Architecture Handoff Log](code/extension/HANDOFF.md)
 
 </div>
 
 ---
+
+## Meridian v1.1.0
+
+[Download Meridian v1.1.0 for Chrome](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/releases/download/v1.1.0/meridian-v1.1.0.zip). Extract the ZIP, open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked** and select the folder containing `manifest.json`.
+
+PDF.js reads compressed PDFs locally and preserves page numbers. Scans need OCR first. UMAP organizes maps with four or more cards. Opening the workspace clears unpinned previews older than seven days.
 
 ## 📌 Executive Summary
 
@@ -124,7 +130,7 @@ All seven milestones have been rigorously benchmarked using automated integratio
 | **WASM Warm Inference Latency** | $\le 15\text{ ms}$ | **$7.1\text{--}11.3\text{ ms}$** | :white_check_mark: **PASSED** |
 | **Canvas Render Performance** | $\ge 60\text{ FPS}$ | **60 FPS** (with Viewport Culling) | :white_check_mark: **PASSED** |
 | **Network Autonomy** | 0 External Requests | **0 Outgoing HTTP/WS Calls** (Blackholed) | :white_check_mark: **PASSED** |
-| **Automated Test Coverage** | 100% Pass Rate | **10 / 10 Playwright Suites Passing** | :white_check_mark: **PASSED** |
+| **Automated Test Coverage** | 100% Pass Rate | **12 / 12 Playwright tests passing** | :white_check_mark: **PASSED** |
 | **Test Matrix Verification** | 29 Test Cases | **29 / 29 Verified** ([`Test_Case.xlsx`](Test_Case.xlsx)) | :white_check_mark: **PASSED** |
 
 ---
@@ -139,7 +145,7 @@ All seven milestones have been rigorously benchmarked using automated integratio
 | **M4: Deep Research & PDF** | 256w/50o sliding token chunker, on-device PDF byte parser, slide-over Passage Inspector. | `src/extraction/chunker.ts`, `src/extraction/pdf.ts`, `src/ui/PassageInspector.tsx` | :white_check_mark: **PASSED** |
 | **M5: 2D Spatial Canvas** | 60 FPS HTML5 Canvas, UMAP layout worker, spring-force collision physics, card pinning. | `src/ui/SpatialCanvas.tsx`, `src/layout/umap.ts`, `src/workers/layout.worker.ts` | :white_check_mark: **PASSED** |
 | **M6: Export & Lifecycle** | Versioned JSON workspace bundle, standalone offline single-file HTML archive, 7-day LRU purge. | `src/export/workspace.ts`, `src/storage/opfs.ts` | :white_check_mark: **PASSED** |
-| **M7: Capstone Deliverables** | 10 Playwright test suites, 29 verified test cases in Test_Case.xlsx, complete final LaTeX report. | `project-report-final/main.tex`, `Test_Case.xlsx`, `code/extension/HANDOFF.md` | :white_check_mark: **PASSED** |
+| **M7: Capstone Deliverables** | 12 Playwright tests, 29 verified test cases in Test_Case.xlsx, complete final LaTeX report. | `project-report-final/main.tex`, `Test_Case.xlsx`, `code/extension/HANDOFF.md` | :white_check_mark: **PASSED** |
 
 ---
 
@@ -189,7 +195,7 @@ cd code/extension
 npm test
 ```
 
-### Test Suite Inventory (10 / 10 Passing in ~6.7s):
+### Test Suite Inventory (12 tests passing):
 1. **`offline.spec.ts` (Foundation Network Blackhole):** Validates 384D WASM inference with all external HTTP/WS traffic routed to blackhole `127.0.0.1:9`.
 2. **`extraction-storage.spec.ts` (Extraction & Search):** Verifies Readability DOM decluttering, AST Markdown parsing, IndexedDB persistence, and sub-20ms cosine scoring.
 3. **`unit-algorithms.spec.ts` (Core Algorithms):** Validates sliding token chunking (256w/50o), PDF byte parser page indexing, and SQ8 quantization error bound ($< 0.005$).

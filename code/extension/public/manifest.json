@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Meridian — Latent Cartographer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Local research workspace. 100% on-device semantic search, vector clustering & spatial cartography.",
   "minimum_chrome_version": "116",
   "permissions": [

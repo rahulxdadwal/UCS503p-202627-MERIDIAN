@@ -30,7 +30,7 @@ export async function exportWorkspaceJson(): Promise<string> {
   const bundle: MeridianWorkspaceBundle = {
     schemaVersion: '1.0.0',
     exportedAt: Date.now(),
-    generator: 'Meridian Latent Cartographer v0.2.0',
+    generator: 'Meridian Latent Cartographer v1.1.0',
     documents,
     chunks: allChunks,
     canvasItems,

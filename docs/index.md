@@ -10,8 +10,11 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/blob/master/LICENSE)
 [![Institution](https://img.shields.io/badge/TIET-UCS503P%20Software%20Engineering-crimson?style=flat-square)](https://www.thapar.edu/)
 
-!!! tip "🚀 Quick Install — Pre-Packaged Release Available"
-    Download the pre-built extension package directly from **[GitHub Releases (v1.0.0)](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/releases/tag/v1.0.0)** and load it unpacked in Chromium in under 30 seconds (zero build tools or dependencies required).
+## Meridian v1.1.0
+
+[Download Meridian v1.1.0 for Chrome](https://github.com/rahulxdadwal/UCS503p-202627-MERIDIAN/releases/download/v1.1.0/meridian-v1.1.0.zip). Extract the ZIP, open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked** and select the folder containing `manifest.json`.
+
+PDF.js reads compressed PDFs locally and preserves page numbers. Scans need OCR first. UMAP organizes maps with four or more cards. Opening the workspace clears unpinned previews older than seven days.
 
 ---
 
@@ -62,7 +65,7 @@ The complete system provides an end-to-end, local-first spatial research workspa
 | **Workspace Portability** | JSON bundle & standalone offline HTML archive | :white_check_mark: **Implemented & Verified** |
 
 !!! success "Full Capstone Milestone Completion"
-    All 7 milestones have been implemented in `code/extension/`, validated with **10/10 automated Playwright tests passing**, mapped to **29 verified test cases** in `Test_Case.xlsx`, and documented in the final capstone report (`project-report-final/main.tex`).
+    All 7 milestones have been implemented in `code/extension/`, validated with **12/12 automated Playwright tests passing**, mapped to **29 verified test cases** in `Test_Case.xlsx`, and documented in the final capstone report (`project-report-final/main.tex`).
 
 ---
 

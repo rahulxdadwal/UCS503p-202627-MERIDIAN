@@ -1,3 +1,4 @@
+import { UMAP } from 'umap-js';
 export interface LayoutItemInput {
   id: string;
   vector: Float32Array;
@@ -15,7 +16,7 @@ export interface LayoutOptions {
 /**
  * High-dimensional dimensionality reduction (384d -> 2D) with spring-force collision relaxation.
  * 1. Computes pairwise cosine distance matrix.
- * 2. Uses Classical Multidimensional Scaling (MDS) projection to seed 2D positions.
+ * 2. Uses UMAP for four or more cards to seed 2D positions.
  * 3. Applies iterative spring-force collision relaxation to prevent card overlapping while preserving semantic clusters.
  * 4. Pinned cards remain locked in place.
  */
@@ -58,22 +59,24 @@ export function compute2DSpatialLayout(
     }
   }
 
-  // 2. Initial Seeding: Use PCA / Classical MDS Approximation
-  // Center matrix B = -0.5 * H * D^2 * H
-  const coords: Array<{ x: number; y: number }> = [];
-  for (let i = 0; i < n; i++) {
-    if (items[i].pinned && items[i].position) {
-      coords.push({ ...items[i].position! });
-    } else {
-      // Seed around center with angular dispersion based on similarity to item 0
-      const angle = (2 * Math.PI * i) / n + (dMatrix[0][i] * 2.0);
-      const radius = 180 + dMatrix[0][i] * 140;
-      coords.push({
-        x: width / 2 + Math.cos(angle) * radius,
-        y: height / 2 + Math.sin(angle) * radius,
-      });
-    }
-  }
+  // Seed the worker deterministically so reopening a workspace keeps its orientation.
+  let seed = 42;
+  const points = n >= 4 ? new UMAP({
+    nNeighbors: Math.min(15, n - 1),
+    nEpochs: 150,
+    random: () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296,
+  }).fit(items.map(item => Array.from(item.vector))) :
+    items.map((_, i) => [Math.cos(2 * Math.PI * i / n), Math.sin(2 * Math.PI * i / n)]);
+  const xs = points.map(p => p[0]);
+  const ys = points.map(p => p[1]);
+  const centerX = (Math.max(...xs) + Math.min(...xs)) / 2;
+  const centerY = (Math.max(...ys) + Math.min(...ys)) / 2;
+  const scale = 0.75 * Math.min(width / Math.max(1, Math.max(...xs) - Math.min(...xs)),
+    height / Math.max(1, Math.max(...ys) - Math.min(...ys)));
+  const coords = items.map((item, i) => item.pinned && item.position ? { ...item.position } : {
+    x: width / 2 + scale * (xs[i] - centerX),
+    y: height / 2 + scale * (ys[i] - centerY),
+  });
 
   // 3. Spring-Force Collision Relaxation Simulation
   const kSpring = 0.05;

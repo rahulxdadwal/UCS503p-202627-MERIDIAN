@@ -141,3 +141,38 @@ test('Tab Ingestion: Directly captures open browser tab DOM when URL field is bl
   }
 });
 
+
+test('offline PDF import survives reload, search and JSON export', async ({ page: source }) => {
+  await source.setContent('<p>Meridian studies planetary orbits and gravity.</p>');
+  const profile = await mkdtemp(join(tmpdir(), 'meridian-research-'));
+  const path = resolve('dist');
+  const context = await chromium.launchPersistentContext(profile, {
+    channel: 'chromium', headless: true,
+    args: [`--disable-extensions-except=${path}`, `--load-extension=${path}`],
+  });
+  try {
+    await context.setOffline(true);
+    const worker = context.serviceWorkers()[0] ?? await context.waitForEvent('serviceworker');
+    const page = await context.newPage();
+    await page.goto(new URL('index.html', worker.url()).href);
+    await page.locator('select').filter({ has: page.locator('option[value=pdf]') }).selectOption('pdf');
+    await page.locator('#pdf-upload').setInputFiles({
+      name: 'Orbit.pdf', mimeType: 'application/pdf', buffer: await source.pdf(),
+    });
+    await expect(page.getByText(/Successfully parsed PDF|PDF parsing failed/)).toContainText('Successfully parsed PDF', { timeout: 15000 });
+    await page.reload();
+    await page.getByPlaceholder(/Ask or search/).fill('planetary orbits');
+    await page.getByRole('button', { name: 'Search Intent' }).click();
+    await expect(page.locator('.search-result-card')).toHaveCount(1, { timeout: 10000 });
+    const download = page.waitForEvent('download', { timeout: 5000 });
+    await page.getByRole('button', { name: /Export Workspace JSON/ }).click();
+    const { readFile } = await import('node:fs/promises');
+    const bundle = JSON.parse(await readFile(await (await download).path(), 'utf8'));
+    expect(bundle.documents[0].text).toContain('planetary orbits');
+    expect(bundle.canvasItems).toHaveLength(1);
+    expect(bundle.embeddings.length).toBeGreaterThan(0);
+  } finally {
+    await context.close();
+    await rm(profile, { recursive: true, force: true });
+  }
+});

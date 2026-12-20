@@ -57,36 +57,23 @@ test('Unit: compute2DSpatialLayout projects embeddings and resolves collisions',
   expect(dist12).toBeGreaterThanOrEqual(130);
 });
 
-test('Unit: PDF parser extracts text streams and identifies page numbers', async () => {
-  // Construct a minimal valid PDF-like byte buffer with text streams
-  const pdfString = `%PDF-1.4
-1 0 obj
-<< /Title (Deep Residual Learning for Image Recognition) >>
-endobj
-2 0 obj
-<< /Type /Page >>
-endobj
-stream
-(1. Introduction) Tj
-(Deep convolutional neural networks have achieved breakthrough performance.) Tj
-endstream
-3 0 obj
-<< /Type /Page >>
-endobj
-stream
-(2. Deep Residual Architecture) Tj
-(We address the degradation problem by introducing a deep residual learning framework.) Tj
-endstream
-%%EOF`;
+test('reads compressed PDF pages and rejects image-only documents', async ({ page }) => {
+  await page.setContent('<p style="break-after:page">First research finding</p><p>Second research finding</p>');
+  const doc = await extractPdfFromBuffer(await page.pdf());
+  expect(doc.blocks.map(b => [b.page, b.text])).toEqual([
+    [1, 'First research finding'], [2, 'Second research finding'],
+  ]);
+  await page.setContent('<canvas></canvas>');
+  await expect(extractPdfFromBuffer(await page.pdf())).rejects.toThrow('No selectable text');
+});
 
-  const buffer = new TextEncoder().encode(pdfString);
-  const doc = await extractPdfFromBuffer(buffer, { fallbackTitle: 'ResNet Paper' });
-
-  expect(doc.sourceType).toBe('pdf');
-  expect(doc.title).toBe('Deep Residual Learning for Image Recognition');
-  expect(doc.blocks.length).toBeGreaterThanOrEqual(2);
-
-  // Check that page numbers were identified
-  const hasPageNumber = doc.blocks.some((b) => typeof b.page === 'number' && b.page >= 1);
-  expect(hasPageNumber).toBe(true);
+test('UMAP preserves pinned positions and is repeatable', () => {
+  const items = Array.from({ length: 12 }, (_, i) => ({
+    id: String(i), pinned: i === 0, position: { x: 250, y: 200 },
+    vector: Float32Array.of(Math.cos(i), Math.sin(i)),
+  }));
+  const result = compute2DSpatialLayout(items);
+  expect(result.get('0')).toEqual(items[0].position);
+  expect(result).toEqual(compute2DSpatialLayout(items));
+  for (const point of result.values()) expect(Number.isFinite(point.x + point.y)).toBe(true);
 });
